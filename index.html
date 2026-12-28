@@ -5,18 +5,250 @@
 <meta name="theme-color" content="#f7f6f0">
 <title>Civics Notebook · 2025 civics practice</title>
 <style>:root{--paper:#f7f6f0;--card:#fffefa;--ink:#1f312a;--soft:#526459;--line:#d5dacf;--green:#154e3c;--pale:#e8efe6;--red:#94402c;--tint:#fbede7;--rust:#a74429;--serif:"Iowan Old Style",Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);min-height:100vh;display:flex;flex-direction:column}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.04em;line-height:1.08}h1{font-size:clamp(44px,6vw,76px)}h2{font-size:clamp(27px,4vw,40px)}h3{font-size:18px}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ac571c;outline-offset:4px}button,input,select{border-radius:7px}input,select{width:100%;border:1px solid #a7b1a7;background:var(--card);padding:10px 12px;color:var(--ink);min-height:46px}input[type=number]{font-size:23px;font-weight:650;font-variant-numeric:tabular-nums}label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}button{border:1px solid transparent}.btn,.alt,.light,.linkbtn{font-weight:600;padding:10px 17px;min-height:42px}.btn{color:white;background:var(--green)}.btn:hover{background:#0d392b}.alt,.light{color:var(--ink);border-color:var(--line);background:var(--card)}.alt:hover,.light:hover,.choice:hover:not([aria-disabled=true]){border-color:#6d8b78;background:#f2f5ee}.light{padding:7px 13px;font-size:14px;min-height:38px}.linkbtn{background:transparent;color:var(--green);text-decoration:underline;text-underline-offset:4px}.top{border-bottom:1px solid var(--line)}.bar,main,footer,#notice{width:min(1060px,calc(100% - 48px));margin:0 auto}.bar{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:650;font-size:21px;letter-spacing:-.04em}.bookicon{display:flex;width:33px;height:25px;align-items:stretch;gap:2px}.bookicon i{width:50%;background:var(--green);border-radius:2px 5px 0 0;transform:skewY(11deg)}.bookicon i+i{transform:skewY(-11deg);border-radius:5px 2px 0 0}main{flex:1;padding:clamp(30px,5vw,70px) 0;outline:0}.muted,.sub,.meta,small{color:var(--soft)}.sub{font-size:18px;max-width:54ch;line-height:1.55;margin-top:14px}.eyebrow{color:var(--rust);text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:750;margin-bottom:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,4vw,38px);box-shadow:0 4px 18px #26372b05}.welcome,.layout{display:grid;grid-template-columns:1.14fr 1fr;gap:clamp(24px,5vw,72px);align-items:start}.welcome{align-items:center;min-height:430px}.welcome .intro{border-left:4px solid var(--rust);padding-left:26px}.welcome .intro h1{max-width:9ch}.welcome .card{max-width:470px;width:100%;justify-self:end}.welcome .card h2,.setup h2{font-size:30px;margin-bottom:18px}.welcome .btn,.setup .btn,.personalform .btn{width:100%;margin-top:16px}.people{display:grid;gap:6px;margin:4px 0 21px;max-height:230px;overflow:auto}.person{display:flex;align-items:center;justify-content:space-between;text-align:left;color:var(--ink);background:var(--paper);padding:11px 14px;border:1px solid var(--line);gap:10px;overflow-wrap:anywhere}.person:hover{border-color:var(--green)}.person small{font-weight:400}.fine{font-size:13px;color:var(--soft);margin-top:13px}.layout{grid-template-columns:minmax(0,1.32fr) minmax(265px,.78fr);margin-top:29px;gap:22px}.introline{display:flex;justify-content:space-between;gap:20px;align-items:end}.introline h1{font-size:clamp(40px,5.3vw,60px)}.tabs{display:flex;border:1px solid var(--line);background:#eeefe8;border-radius:9px;padding:4px;gap:4px;margin:10px 0 22px}.tab{background:transparent;color:var(--soft);flex:1;font-size:14px;padding:9px;font-weight:650}.tab[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #15251a26}.range-row{display:grid;grid-template-columns:minmax(135px,1fr) minmax(80px,.68fr);gap:16px;align-items:end}.range-row .muted{padding-bottom:11px;font-size:14px}.range-row.single{display:block}.scope{margin:17px 0 2px;padding:13px 15px;border-left:3px solid #6a8b70;background:#edf1e8;font-size:15px}.side{background:#e9eee3;border-color:#d1dbcc;box-shadow:none}.side h2{font-size:29px}.side p{color:#3b5042;margin:12px 0 16px}.rule{border:0;border-top:1px solid var(--line);margin:22px 0}.barline{display:flex;align-items:center;justify-content:space-between;gap:12px}.meta{font-size:14px}.quizwrap{max-width:790px;margin:0 auto}.quizhead,.quizfoot{display:flex;justify-content:space-between;align-items:center;gap:12px}.quizhead{margin-bottom:13px}.meter{height:6px;border-radius:8px;background:#dfe5db;overflow:hidden;margin-bottom:20px}.meter span{display:block;background:var(--green);height:100%;transition:width .2s}.qtitle{font-size:clamp(27px,3.7vw,41px);line-height:1.15;margin-bottom:10px}.qmeta{font-size:13px;color:var(--soft);margin-bottom:16px}.choices{display:grid;gap:9px;margin:22px 0 8px}.choice{display:flex;align-items:center;gap:12px;border:1px solid #ccd4c9;background:var(--card);padding:13px 15px;color:var(--ink);font-size:16px;line-height:1.4;text-align:left}.letter{font-size:13px;font-weight:650;border:1px solid var(--line);border-radius:5px;min-width:27px;height:27px;text-align:center;display:grid;place-items:center;background:#f6f6f0}.choice.good,.feedback.good{border-color:#71977c;background:var(--pale)}.choice.bad,.feedback.bad{border-color:#bc8a78;background:var(--tint)}.choice[aria-disabled=true]{cursor:default}.feedback{margin:17px 0 10px;padding:13px 16px;border:1px solid;border-radius:7px}.feedback strong{display:block}.quizfoot{margin-top:20px;flex-wrap:wrap}.details{margin-top:15px;font-size:14px}.details summary{color:var(--green);cursor:pointer}.details ul{margin:8px 0 0;padding-left:22px}.err{color:#96381e;font-size:14px}.err:empty,#notice:empty{display:none}#notice{padding:10px 0;color:var(--rust)}footer{border-top:1px solid var(--line);padding:16px 0 22px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft)}.resultNumber{font:500 clamp(52px,8vw,84px)/1 var(--serif);letter-spacing:-.06em;color:var(--green);margin:16px 0 12px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.review{border-top:1px solid var(--line);padding:12px 0;font-size:15px}.review p{margin:4px 0}dialog{width:min(590px,calc(100% - 28px));max-height:86vh;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:25px;overflow:auto}dialog::backdrop{background:#142a20a6}.dialogHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.dialogHead h2{font-size:32px}.formfield{margin-top:16px}.formfield a,.personalform a{font-size:13px}.formfield input{margin:3px 0}.personalform{margin:20px 0}.smallcap{font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:11px}.saveRow{position:sticky;bottom:-25px;background:var(--card);padding:14px 0 4px}.alert{color:var(--rust)}[hidden]{display:none!important}.nameclip{overflow-wrap:anywhere}.who{max-width:24ch;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:720px){.welcome,.layout{grid-template-columns:1fr;gap:22px}.welcome{min-height:0;align-items:start}.welcome .card{max-width:none}.welcome .intro h1{max-width:none}.welcome .intro{padding-left:18px}.introline{align-items:start}.bar,main,footer,#notice{width:min(100% - 28px,650px)}.bar{min-height:60px}.brand{font-size:18px}.qtitle{font-size:29px}.sub{font-size:16px}.welcome .intro h1{font-size:48px}.range-row{gap:9px}.top .light{max-width:45%;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.quizhead .meta{font-size:13px}.card{padding:21px 18px}.choice{padding:11px;gap:9px}.quizhead .light{padding:5px 9px}.introline h1{font-size:42px}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);min-height:100vh;display:flex;flex-direction:column}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.04em;line-height:1.08}h1{font-size:clamp(44px,6vw,76px)}h2{font-size:clamp(27px,4vw,40px)}h3{font-size:18px}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ac571c;outline-offset:4px}button,input,select{border-radius:7px}input,select{width:100%;border:1px solid #a7b1a7;background:var(--card);padding:10px 12px;color:var(--ink);min-height:46px}input[type=number]{font-size:23px;font-weight:650;font-variant-numeric:tabular-nums}label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}button{border:1px solid transparent}.btn,.alt,.light,.linkbtn{font-weight:600;padding:10px 17px;min-height:42px}.btn{color:white;background:var(--green)}.btn:hover{background:#0d392b}.alt,.light{color:var(--ink);border-color:var(--line);background:var(--card)}.alt:hover,.light:hover{border-color:#6d8b78;background:#f2f5ee}.light{padding:7px 13px;font-size:14px;min-height:38px}.linkbtn{background:transparent;color:var(--green);text-decoration:underline;text-underline-offset:4px}.top{border-bottom:1px solid var(--line)}.bar,main,footer,#notice{width:min(1060px,calc(100% - 48px));margin:0 auto}.bar{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:650;font-size:21px;letter-spacing:-.04em}.bookicon{display:flex;width:33px;height:25px;align-items:stretch;gap:2px}.bookicon i{width:50%;background:var(--green);border-radius:2px 5px 0 0;transform:skewY(11deg)}.bookicon i+i{transform:skewY(-11deg);border-radius:5px 2px 0 0}main{flex:1;padding:clamp(30px,5vw,70px) 0;outline:0}.muted,.sub,.meta,small{color:var(--soft)}.sub{font-size:18px;max-width:54ch;line-height:1.55;margin-top:14px}.eyebrow{color:var(--rust);text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:750;margin-bottom:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,4vw,38px);box-shadow:0 4px 18px #26372b05}.welcome,.layout{display:grid;grid-template-columns:1.14fr 1fr;gap:clamp(24px,5vw,72px);align-items:start}.welcome{align-items:center;min-height:430px}.welcome .intro{border-left:4px solid var(--rust);padding-left:26px}.welcome .intro h1{max-width:9ch}.welcome .card{max-width:470px;width:100%;justify-self:end}.welcome .card h2,.setup h2{font-size:30px;margin-bottom:18px}.welcome .btn,.setup .btn,.personalform .btn{width:100%;margin-top:16px}.people{display:grid;gap:6px;margin:4px 0 21px;max-height:230px;overflow:auto}.person{display:flex;align-items:center;justify-content:space-between;text-align:left;color:var(--ink);background:var(--paper);padding:11px 14px;border:1px solid var(--line);gap:10px;overflow-wrap:anywhere}.person:hover{border-color:var(--green)}.person small{font-weight:400}.fine{font-size:13px;color:var(--soft);margin-top:13px}.layout{grid-template-columns:minmax(0,1.32fr) minmax(265px,.78fr);margin-top:29px;gap:22px}.introline{display:flex;justify-content:space-between;gap:20px;align-items:end}.introline h1{font-size:clamp(40px,5.3vw,60px)}.tabs{display:flex;border:1px solid var(--line);background:#eeefe8;border-radius:9px;padding:4px;gap:4px;margin:10px 0 22px}.tab{background:transparent;color:var(--soft);flex:1;font-size:14px;padding:9px;font-weight:650}.tab[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #15251a26}.range-row{display:grid;grid-template-columns:minmax(135px,1fr) minmax(80px,.68fr);gap:16px;align-items:end}.range-row .muted{padding-bottom:11px;font-size:14px}.range-row.single{display:block}.scope{margin:17px 0 2px;padding:13px 15px;border-left:3px solid #6a8b70;background:#edf1e8;font-size:15px}.side{background:#e9eee3;border-color:#d1dbcc;box-shadow:none}.side h2{font-size:29px}.side p{color:#3b5042;margin:12px 0 16px}.rule{border:0;border-top:1px solid var(--line);margin:22px 0}.barline{display:flex;align-items:center;justify-content:space-between;gap:12px}.meta{font-size:14px}.quizwrap{max-width:790px;margin:0 auto}.quizhead,.quizfoot{display:flex;justify-content:space-between;align-items:center;gap:12px}.quizhead{margin-bottom:13px}.meter{height:6px;border-radius:8px;background:#dfe5db;overflow:hidden;margin-bottom:20px}.meter span{display:block;background:var(--green);height:100%;transition:width .2s}.qtitle{font-size:clamp(27px,3.7vw,41px);line-height:1.15;margin-bottom:10px}.qmeta{font-size:13px;color:var(--soft);margin-bottom:16px}.feedback.good{border-color:#71977c;background:var(--pale)}.feedback.bad{border-color:#bc8a78;background:var(--tint)}.feedback{margin:17px 0 10px;padding:13px 16px;border:1px solid;border-radius:7px}.feedback strong{display:block}.quizfoot{margin-top:20px;flex-wrap:wrap}.details{margin-top:15px;font-size:14px}.details summary{color:var(--green);cursor:pointer}.details ul{margin:8px 0 0;padding-left:22px}.err{color:#96381e;font-size:14px}.err:empty,#notice:empty{display:none}#notice{padding:10px 0;color:var(--rust)}footer{border-top:1px solid var(--line);padding:16px 0 22px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft)}.resultNumber{font:500 clamp(52px,8vw,84px)/1 var(--serif);letter-spacing:-.06em;color:var(--green);margin:16px 0 12px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.review{border-top:1px solid var(--line);padding:12px 0;font-size:15px}.review p{margin:4px 0}dialog{width:min(590px,calc(100% - 28px));max-height:86vh;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:25px;overflow:auto}dialog::backdrop{background:#142a20a6}.dialogHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.dialogHead h2{font-size:32px}.formfield{margin-top:16px}.formfield a,.personalform a{font-size:13px}.formfield input{margin:3px 0}.personalform{margin:20px 0}.smallcap{font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:11px}.saveRow{position:sticky;bottom:-25px;background:var(--card);padding:14px 0 4px}.alert{color:var(--rust)}[hidden]{display:none!important}.nameclip{overflow-wrap:anywhere}.who{max-width:24ch;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:720px){.welcome,.layout{grid-template-columns:1fr;gap:22px}.welcome{min-height:0;align-items:start}.welcome .card{max-width:none}.welcome .intro h1{max-width:none}.welcome .intro{padding-left:18px}.introline{align-items:start}.bar,main,footer,#notice{width:min(100% - 28px,650px)}.bar{min-height:60px}.brand{font-size:18px}.qtitle{font-size:29px}.sub{font-size:16px}.welcome .intro h1{font-size:48px}.range-row{gap:9px}.top .light{max-width:45%;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.quizhead .meta{font-size:13px}.card{padding:21px 18px}.quizhead .light{padding:5px 9px}.introline h1{font-size:42px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.answerbox{border-top:1px solid var(--line);margin-top:24px;padding-top:22px}
+.answerbox .barline{margin-bottom:12px;flex-wrap:wrap}
+.answerbox label{font-size:16px;margin:0}
+textarea{display:block;width:100%;padding:14px 16px;border-radius:9px;background:#fff;color:var(--ink);font:18px/1.5 var(--sans);border:1px solid #97a89a;resize:vertical;min-height:96px}
+textarea:focus-visible{outline:3px solid #648977;outline-offset:2px}
+textarea:read-only{background:#f6f8f3}
+#speak{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:56px;min-width:195px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#speak>*{pointer-events:none}
+.readOption{display:flex;align-items:center;gap:11px;min-height:48px;margin:9px 0 0;cursor:pointer}
+.readOption input{width:21px;height:21px;min-height:0;margin:0;flex-shrink:0;accent-color:var(--green)}
+.voicePanel{border-top:1px solid var(--line);padding-top:10px}
+.voicePanel select{min-width:0;text-overflow:ellipsis}
+.voiceRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;margin-top:10px}
+.voiceRow button{min-height:46px;white-space:nowrap}
+.voicePanel .fine{margin-top:7px;line-height:1.4}
+.voicePanel .err{margin-top:6px}
+.voicePanel label{margin-bottom:4px}
+.voicePanel .voiceRow label{margin:0}
+.voiceRow select{margin-top:4px;font-weight:400;font-size:16px}
+.sample{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--green);background:var(--pale);border:0;border-radius:8px;font-size:15px;font-weight:600;padding:10px 12px}
+.sample svg{flex-shrink:0}
+@media(max-width:380px){.voiceRow{gap:6px}.voiceRow select{padding-inline:6px}.sample{padding-inline:9px;font-size:14px}}
+.questionTools{margin-bottom:14px;flex-wrap:wrap;gap:4px}
+.questionTools .eyebrow{margin:0}
+#readQuestion{display:inline-flex;align-items:center;justify-content:center;gap:7px;color:var(--green);background:var(--pale);border:0;min-height:44px;min-width:156px}
+#readQuestion:disabled{opacity:.6}
+.speakerLink{padding:12px 0 18px}
+#speakerName{margin-top:7px}
+#speak[aria-pressed=true]{background:var(--rust)}
+#speak:disabled,.btn:disabled{opacity:.55}
+#voiceStatus{font-size:14px;color:var(--soft);margin-top:8px}
+#voiceStatus.alert{color:var(--rust)}
+#check{min-width:155px}
+.transcript,.details,.review,.feedback{overflow-wrap:anywhere}
+.transcript{font-size:18px;margin-top:6px;white-space:pre-line}
+.details li{margin:4px 0}
+.details li.matched{color:var(--green);font-weight:700}
+.details li.matched::marker{content:"✓  "}
+.details summary{font-weight:600}
+.localkey{margin:16px 0 0}
+.side .eyebrow{color:var(--rust);margin-top:0}
+.answerbox .fine{line-height:1.45}
+main:has(.quizwrap){padding-top:clamp(16px,3vh,32px)}
+.quizwrap article.card{padding-block:clamp(18px,3vh,32px)}
+.answerbox .barline:has(#voiceStatus){margin:6px 0 0}
+#voiceStatus{margin:0;flex:1 1 235px}
+#clear{padding:4px 10px;min-height:32px}
+@media(max-height:800px){
+  .quizwrap .qtitle{font-size:clamp(26px,3.3vw,35px)}
+  .quizhead,.meter,.quizwrap .qmeta,.quizwrap .eyebrow{margin-bottom:10px}
+  .answerbox{margin-top:12px;padding-top:12px}
+  .answerbox .quizfoot{margin-top:12px}
+  .answerbox textarea{min-height:76px;height:80px;padding:10px 13px}
+  .answerbox .fine{margin-top:10px}
+}
+@media(max-width:600px){
+  .bar,main,footer,#notice{width:calc(100% - 24px)}
+  main,main:has(.quizwrap){padding:14px 0 calc(18px + env(safe-area-inset-bottom))}
+  .bar{min-height:56px;gap:5px}
+  .brand{gap:7px;font-size:17px;white-space:nowrap}
+  .bookicon{width:24px;height:20px}
+  .top .light{max-width:42%;padding:6px 9px}
+  .quizhead{gap:8px;margin-bottom:8px}
+  .quizhead .light{flex-shrink:0}
+  .meter{margin-bottom:12px;height:5px}
+  .quizwrap .card,.quizwrap article.card{padding:14px 16px 16px}
+  .quizwrap .qtitle{font-size:clamp(24px,6.8vw,30px);line-height:1.16;letter-spacing:-.025em}
+  .questionTools{margin-bottom:10px}
+  .questionTools .eyebrow{letter-spacing:.09em}
+  .quizwrap .qmeta{font-size:12px;line-height:1.45;margin-bottom:12px}
+  .quizwrap .qmeta a{white-space:nowrap}
+  .answerbox{margin:12px 0 0;padding-top:12px}
+  .answerbox .barline:first-child{display:grid;grid-template-columns:1fr;gap:9px;margin-bottom:10px}
+  .answerbox label{font-size:15px}
+  #speak{width:100%;min-height:60px;border-radius:12px;font-size:18px}
+  #speak svg{width:23px;height:23px}
+  .answerbox textarea{min-height:78px;height:82px;padding:10px 12px;font-size:17px}
+  .answerbox .barline:has(#voiceStatus){gap:6px;flex-wrap:nowrap}
+  #voiceStatus{font-size:13px;line-height:1.4;flex:1}
+  .quizfoot,.answerbox .quizfoot{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin-top:12px}
+  #check,#next,.quizfoot .btn{grid-row:1}
+  .quizfoot>span:empty{display:none}
+  .quizfoot .linkbtn{padding:8px 0;font-size:14px}
+  .answerbox .fine{margin:6px 0 0;font-size:12px}
+  button.light,.tab,#clear,.linkbtn{min-height:44px}
+  .btn,.alt,.person{min-height:50px}
+  .layout,.welcome{gap:14px;margin-top:14px}
+  .layout>*,.welcome>*{min-width:0}
+  .introline h1,.welcome .intro h1{font-size:38px}
+  .introline .eyebrow{margin-bottom:6px}
+  .side h2,.setup h2,.welcome .card h2{font-size:26px}
+  .formfield a{display:inline-flex;align-items:center;min-height:44px}
+  dialog{padding:18px;max-height:85dvh}
+  .saveRow{bottom:-18px;padding-bottom:12px}
+  .actions button,.saveRow button{width:100%}
+  footer{gap:12px;font-size:12px}
+}
+@media(max-width:360px){
+  .top .light{font-size:13px;padding-inline:6px}
+  .questionTools .eyebrow{letter-spacing:.04em}
+  #readQuestion{min-width:0;padding-inline:9px;font-size:13px}
+  .quizwrap article.card{padding-inline:12px}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="bar"><a class="brand" href="#home" id="home"><span class="bookicon" aria-hidden="true"><i></i><i></i></span>Civics Notebook</a><button class="light" id="switcher" hidden>Switch learner</button></div></header>
 <main id="main" tabindex="-1"></main>
 <p id="notice" role="status" aria-live="polite"></p>
-<footer><span>2025 civics study guide</span><a href="2025-Civics-Test-128-Questions-and-Answers.pdf" target="_blank" rel="noopener">Open your PDF ↗</a></footer>
-<dialog id="settings"><div class="dialogHead"><h2>Personal answers</h2><button id="closeSettings" class="light" aria-label="Close personal answers">Close</button></div><p class="muted">Save the answers for where you live. Check current officeholders before your interview. These answers belong to this learner.</p><form id="answerForm"></form></dialog>
-<script type="application/json" id="bank">[{"id": 1, "page": 2, "section": "Principles of American Government", "q": "What is the form of government of the United States?", "answers": ["Republic", "Constitution-based federal republic", "Representative democracy"], "choices": ["Representative democracy", "Absolute monarchy", "Military dictatorship", "One-party dictatorship"]}, {"id": 2, "page": 2, "section": "Principles of American Government", "q": "What is the supreme law of the land?", "answers": ["(U.S.) Constitution"], "choices": ["The U.S. Constitution", "The Declaration of Independence", "The Mayflower Compact", "The Federalist Papers"]}, {"id": 3, "page": 2, "section": "Principles of American Government", "q": "Name one thing the U.S. Constitution does.", "answers": ["Forms the government", "Defines powers of government", "Defines the parts of government", "Protects the rights of the people"], "choices": ["Defines the powers of government", "Chooses a governor for every state", "Sets one national sales tax rate", "Names every future president"]}, {"id": 4, "page": 2, "section": "Principles of American Government", "q": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?", "answers": ["Self-government", "Popular sovereignty", "Consent of the governed", "People should govern themselves", "(Example of) social contract"], "choices": ["The people govern themselves", "Only members of Congress are citizens", "The states answer to a king", "Judges inherit their offices"]}, {"id": 5, "page": 2, "section": "Principles of American Government", "q": "How are changes made to the U.S. Constitution?", "answers": ["Amendments", "The amendment process"], "choices": ["Through the amendment process", "By a presidential speech alone", "By a governor’s executive order", "By a simple majority in one house alone"]}, {"id": 6, "page": 2, "section": "Principles of American Government", "q": "What does the Bill of Rights protect?", "answers": ["(The basic) rights of Americans", "(The basic) rights of people living in the United States"], "choices": ["The basic rights of people living in the United States", "The president’s right to serve for life", "The states’ right to print money", "A hereditary seat in Congress"]}, {"id": 7, "page": 2, "section": "Principles of American Government", "q": "How many amendments does the U.S. Constitution have?", "answers": ["Twenty-seven (27)"], "choices": ["27", "10", "19", "33"]}, {"id": 8, "page": 2, "section": "Principles of American Government", "q": "Why is the Declaration of Independence important?", "answers": ["It says America is free from British control.", "It says all people are created equal.", "It identifies inherent rights.", "It identifies individual freedoms."], "choices": ["It says the colonies are free from British control", "It established the U.S. Supreme Court", "It created the first national bank", "It added the Bill of Rights to the Constitution"]}, {"id": 9, "page": 3, "section": "Principles of American Government", "q": "What founding document said the American colonies were free from Britain?", "answers": ["Declaration of Independence"], "choices": ["Declaration of Independence", "Articles of Confederation", "U.S. Constitution", "Mayflower Compact"]}, {"id": 10, "page": 3, "section": "Principles of American Government", "q": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.", "answers": ["Equality", "Liberty", "Social contract", "Natural rights", "Limited government", "Self-government"], "choices": ["Liberty and self-government", "Liberty and hereditary rule", "Natural rights and absolute monarchy", "Equality and rule by a king"]}, {"id": 11, "page": 3, "section": "Principles of American Government", "q": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?", "answers": ["Declaration of Independence"], "choices": ["Declaration of Independence", "U.S. Constitution", "Articles of Confederation", "Federalist Papers"]}, {"id": 12, "page": 3, "section": "Principles of American Government", "q": "What is the economic system of the United States?", "answers": ["Capitalism", "Free market economy"], "choices": ["A free market economy", "A centrally planned economy", "A feudal economy", "A traditional barter-only economy"]}, {"id": 13, "page": 3, "section": "Principles of American Government", "q": "What is the rule of law?", "answers": ["Everyone must follow the law.", "Leaders must obey the law.", "Government must obey the law.", "No one is above the law."], "choices": ["Everyone must follow the law", "The president is exempt from the law", "Each citizen chooses which laws apply", "Only elected officials must follow the law"]}, {"id": 14, "page": 3, "section": "Principles of American Government", "q": "Many documents influenced the U.S. Constitution. Name one.", "answers": ["Declaration of Independence", "Articles of Confederation", "Federalist Papers", "Anti-Federalist Papers", "Virginia Declaration of Rights", "Fundamental Orders of Connecticut", "Mayflower Compact", "Iroquois Great Law of Peace"], "choices": ["Articles of Confederation", "Emancipation Proclamation", "Gettysburg Address", "Fourteen Points"]}, {"id": 15, "page": 3, "section": "Principles of American Government", "q": "There are three branches of government. Why?", "answers": ["So one part does not become too powerful", "Checks and balances", "Separation of powers"], "choices": ["To keep one part from becoming too powerful", "To let each state appoint a president", "To give every branch its own military", "To divide the country into three regions"]}, {"id": 16, "page": 4, "section": "System of Government", "q": "Name the three branches of government.", "answers": ["Legislative, executive, and judicial", "Congress, president, and the courts"], "choices": ["Legislative, executive, and judicial", "Federal, state, and local", "Senate, House, and Cabinet", "Treasury, State, and Justice"]}, {"id": 17, "page": 4, "section": "System of Government", "q": "The President of the United States is in charge of which branch of government?", "answers": ["Executive branch"], "choices": ["Executive branch", "Legislative branch", "Judicial branch", "State legislature"]}, {"id": 18, "page": 4, "section": "System of Government", "q": "What part of the federal government writes laws?", "answers": ["(U.S.) Congress", "(U.S. or national) legislature", "Legislative branch"], "choices": ["Congress", "The Cabinet", "The Supreme Court", "The Electoral College"]}, {"id": 19, "page": 4, "section": "System of Government", "q": "What are the two parts of the U.S. Congress?", "answers": ["Senate and House (of Representatives)"], "choices": ["The Senate and the House of Representatives", "The Senate and the Cabinet", "The House and the Supreme Court", "The Cabinet and the Electoral College"]}, {"id": 20, "page": 4, "section": "System of Government", "q": "Name one power of the U.S. Congress.", "answers": ["Writes laws", "Declares war", "Makes the federal budget"], "choices": ["Declares war", "Signs bills into law", "Pardons federal offenses", "Nominates Supreme Court justices"]}, {"id": 21, "page": 4, "section": "System of Government", "q": "How many U.S. senators are there?", "answers": ["One hundred (100)"], "choices": ["100", "50", "435", "538"]}, {"id": 22, "page": 4, "section": "System of Government", "q": "How long is a term for a U.S. senator?", "answers": ["Six (6) years"], "choices": ["6 years", "2 years", "4 years", "8 years"]}, {"id": 23, "page": 4, "section": "System of Government", "q": "Who is one of your state’s U.S. senators now?", "answers": ["Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]"], "choices": ["@local", "John Adams", "Thomas Jefferson", "Benjamin Franklin"]}, {"id": 24, "page": 4, "section": "System of Government", "q": "How many voting members are in the House of Representatives?", "answers": ["Four hundred thirty-five (435)"], "choices": ["435", "100", "270", "538"]}, {"id": 25, "page": 4, "section": "System of Government", "q": "How long is a term for a member of the House of Representatives?", "answers": ["Two (2) years"], "choices": ["2 years", "4 years", "6 years", "8 years"]}, {"id": 26, "page": 4, "section": "System of Government", "q": "Why do U.S. representatives serve shorter terms than U.S. senators?", "answers": ["To more closely follow public opinion"], "choices": ["To follow public opinion more closely", "To give each state the same number of House seats", "To avoid holding elections in even years", "To let senators appoint representatives"]}, {"id": 27, "page": 4, "section": "System of Government", "q": "How many senators does each state have?", "answers": ["Two (2)"], "choices": ["2", "1", "4", "6"]}, {"id": 28, "page": 5, "section": "System of Government", "q": "Why does each state have two senators?", "answers": ["Equal representation (for small states)", "The Great Compromise (Connecticut Compromise)"], "choices": ["To give states equal representation in the Senate", "To match each state’s population", "To give each governor two votes in Congress", "To give each political party one seat"]}, {"id": 29, "page": 5, "section": "System of Government", "q": "Name your U.S. representative.", "answers": ["Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]"], "choices": ["@local", "James Madison", "Alexander Hamilton", "Frederick Douglass"]}, {"id": 30, "page": 5, "section": "System of Government", "q": "What is the name of the Speaker of the House of Representatives now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives."], "choices": ["Mike Johnson", "Nancy Pelosi", "Kevin McCarthy", "Paul Ryan"]}, {"id": 31, "page": 5, "section": "System of Government", "q": "Who does a U.S. senator represent?", "answers": ["Citizens of their state", "People of their state"], "choices": ["The people of their state", "Only the people in one House district", "Only members of the state legislature", "Only the mayors in their state"]}, {"id": 32, "page": 5, "section": "System of Government", "q": "Who elects U.S. senators?", "answers": ["Citizens from their state"], "choices": ["Citizens of their state", "Members of the U.S. House", "Supreme Court justices", "The president’s Cabinet"]}, {"id": 33, "page": 5, "section": "System of Government", "q": "Who does a member of the House of Representatives represent?", "answers": ["Citizens in their (congressional) district", "Citizens in their district", "People from their (congressional) district", "People in their district"], "choices": ["The people in their congressional district", "Only their state’s senators", "Only their state’s mayors", "Only citizens in the state capital"]}, {"id": 34, "page": 5, "section": "System of Government", "q": "Who elects members of the House of Representatives?", "answers": ["Citizens from their (congressional) district"], "choices": ["Citizens in their congressional district", "Members of the U.S. Senate", "The state’s governor", "Members of the president’s Cabinet"]}, {"id": 35, "page": 5, "section": "System of Government", "q": "Some states have more representatives than other states. Why?", "answers": ["(Because of) the state’s population", "(Because) they have more people", "(Because) some states have more people"], "choices": ["House seats are based on population", "Seats are based on land area", "Seats are based on the state’s age", "Seats are based on the number of counties"]}, {"id": 36, "page": 5, "section": "System of Government", "q": "The President of the United States is elected for how many years?", "answers": ["Four (4) years"], "choices": ["4 years", "2 years", "6 years", "8 years"]}, {"id": 37, "page": 5, "section": "System of Government", "q": "The President of the United States can serve only two terms. Why?", "answers": ["(Because of) the 22nd Amendment", "To keep the president from becoming too powerful"], "choices": ["The 22nd Amendment limits presidential terms", "The 1st Amendment limits presidential terms", "Congress votes on the limit each election year", "The vice president chooses the limit"]}, {"id": 38, "page": 5, "section": "System of Government", "q": "What is the name of the President of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the President of the United States."], "choices": ["Donald Trump", "Joe Biden", "Barack Obama", "George W. Bush"]}, {"id": 39, "page": 6, "section": "System of Government", "q": "What is the name of the Vice President of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States."], "choices": ["JD Vance", "Kamala Harris", "Mike Pence", "Al Gore"]}, {"id": 40, "page": 6, "section": "System of Government", "q": "If the president can no longer serve, who becomes president?", "answers": ["The Vice President (of the United States)"], "choices": ["The vice president", "The chief justice", "The secretary of state", "The Senate majority leader"]}, {"id": 41, "page": 6, "section": "System of Government", "q": "Name one power of the president.", "answers": ["Signs bills into law", "Vetoes bills", "Enforces laws", "Commander in Chief (of the military)", "Chief diplomat", "Appoints federal judges"], "choices": ["Vetoes bills", "Declares war", "Ratifies constitutional amendments alone", "Elects the Speaker of the House"]}, {"id": 42, "page": 6, "section": "System of Government", "q": "Who is Commander in Chief of the U.S. military?", "answers": ["The President (of the United States)"], "choices": ["The president", "The secretary of state", "The chief justice", "The Speaker of the House"]}, {"id": 43, "page": 6, "section": "System of Government", "q": "Who signs bills to become laws?", "answers": ["The President (of the United States)"], "choices": ["The president", "The vice president", "The Speaker of the House acting alone", "The chief justice"]}, {"id": 44, "page": 6, "section": "System of Government", "q": "Who vetoes bills?", "answers": ["The President (of the United States)"], "choices": ["The president", "The chief justice", "The Senate majority leader", "The secretary of state"]}, {"id": 45, "page": 6, "section": "System of Government", "q": "Who appoints federal judges?", "answers": ["The President (of the United States)"], "choices": ["The president", "The chief justice", "The Speaker of the House", "The attorney general"]}, {"id": 46, "page": 6, "section": "System of Government", "q": "The executive branch has many parts. Name one.", "answers": ["President (of the United States)", "Cabinet", "Federal departments and agencies"], "choices": ["The Cabinet", "The U.S. Senate", "The Supreme Court", "The House of Representatives"]}, {"id": 47, "page": 6, "section": "System of Government", "q": "What does the President’s Cabinet do?", "answers": ["Advises the President (of the United States)"], "choices": ["Advises the president", "Elects the president", "Confirms all federal judges", "Decides cases before the Supreme Court"]}, {"id": 48, "page": 7, "section": "System of Government", "q": "What are two Cabinet-level positions?", "answers": ["Attorney General", "Secretary of Agriculture", "Secretary of Commerce", "Secretary of Education", "Secretary of Energy", "Secretary of Health and Human Services", "Secretary of Homeland Security", "Secretary of Housing and Urban Development", "Secretary of the Interior", "Secretary of Labor", "Secretary of State", "Secretary of Transportation", "Secretary of the Treasury", "Secretary of Veterans Affairs", "Secretary of War (Defense)", "Vice-President", "Administrator of the Environmental Protection Agency", "Administrator of the Small Business Administration", "Director of the Central Intelligence Agency", "Director of the Office of Management and Budget", "Director of National Intelligence", "United States Trade Representative"], "choices": ["Secretary of State and Attorney General", "Chief Justice and Attorney General", "Senate Majority Leader and Secretary of State", "Speaker of the House and Chief Justice"]}, {"id": 49, "page": 7, "section": "System of Government", "q": "Why is the Electoral College important?", "answers": ["It decides who is elected president.", "It provides a compromise between the popular election of the president and congressional selection."], "choices": ["It decides who is elected president", "It approves Supreme Court nominees", "It sets the number of U.S. senators", "It chooses the Speaker of the House"]}, {"id": 50, "page": 7, "section": "System of Government", "q": "What is one part of the judicial branch?", "answers": ["Supreme Court", "Federal Courts"], "choices": ["The Supreme Court", "The U.S. Senate", "The Cabinet", "The Electoral College"]}, {"id": 51, "page": 7, "section": "System of Government", "q": "What does the judicial branch do?", "answers": ["Reviews laws", "Explains laws", "Resolves disputes (disagreements) about the law", "Decides if a law goes against the (U.S.) Constitution"], "choices": ["Resolves disputes about the law", "Signs bills into law", "Commands the armed forces", "Negotiates treaties with other countries"]}, {"id": 52, "page": 7, "section": "System of Government", "q": "What is the highest court in the United States?", "answers": ["Supreme Court"], "choices": ["The U.S. Supreme Court", "A U.S. district court", "A state supreme court", "A U.S. court of appeals"]}, {"id": 53, "page": 8, "section": "System of Government", "q": "How many seats are on the Supreme Court?", "answers": ["Nine (9)"], "choices": ["9", "5", "7", "12"]}, {"id": 54, "page": 8, "section": "System of Government", "q": "How many Supreme Court justices are usually needed to decide a case?", "answers": ["Five (5)"], "choices": ["5", "3", "7", "9"]}, {"id": 55, "page": 8, "section": "System of Government", "q": "How long do Supreme Court justices serve?", "answers": ["(For) life", "Lifetime appointment", "(Until) retirement"], "choices": ["For life, subject to retirement or removal", "For a single four-year term", "For renewable six-year terms", "Until the president who appointed them leaves office"]}, {"id": 56, "page": 8, "section": "System of Government", "q": "Supreme Court justices serve for life. Why?", "answers": ["To be independent (of politics)", "To limit outside (political) influence"], "choices": ["To keep judges independent of political pressure", "To give each president nine appointments", "To let judges campaign without term limits", "To make the courts part of Congress"]}, {"id": 57, "page": 8, "section": "System of Government", "q": "Who is the Chief Justice of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States."], "choices": ["John Roberts", "William Rehnquist", "Warren Burger", "Earl Warren"]}, {"id": 58, "page": 8, "section": "System of Government", "q": "Name one power that is only for the federal government.", "answers": ["Print paper money", "Mint coins", "Declare war", "Create an army", "Make treaties", "Set foreign policy"], "choices": ["Mint coins", "Issue a state driver’s license", "Approve local zoning", "Set a state’s school attendance rules"]}, {"id": 59, "page": 8, "section": "System of Government", "q": "Name one power that is only for the states.", "answers": ["Provide schooling and education", "Provide protection (police)", "Provide safety (fire departments)", "Give a driver’s license", "Approve zoning and land use"], "choices": ["Issue a driver’s license", "Mint coins", "Declare war", "Make treaties with other countries"]}, {"id": 60, "page": 8, "section": "System of Government", "q": "What is the purpose of the 10th Amendment?", "answers": ["(It states that the) powers not given to the federal government belong to the states or to the people."], "choices": ["It reserves powers to the states or the people when the Constitution does not give them to the federal government or prohibit them to the states", "It creates a national sales tax", "It limits the president to two elected terms", "It guarantees a jury in federal criminal trials"]}, {"id": 61, "page": 8, "section": "System of Government", "q": "Who is the governor of your state now?", "answers": ["Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]"], "choices": ["@local", "John Hancock", "Patrick Henry", "Samuel Adams"]}, {"id": 62, "page": 8, "section": "System of Government", "q": "What is the capital of your state?", "answers": ["Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]"], "choices": ["@local", "Philadelphia", "Los Angeles", "Chicago"]}, {"id": 63, "page": 9, "section": "Rights and Responsibilities", "q": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.", "answers": ["Citizens eighteen (18) and older (can vote).", "You don’t have to pay (a poll tax) to vote.", "Any citizen can vote. (Women and men can vote.)", "A male citizen of any race (can vote)."], "choices": ["Citizens 18 and older can vote", "Only citizens over 30 can vote", "Citizens must own land to vote", "Citizens must pass a reading test to vote"]}, {"id": 64, "page": 9, "section": "Rights and Responsibilities", "q": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?", "answers": ["Citizens", "Citizens of the United States", "U.S. citizens"], "choices": ["U.S. citizens", "All tourists", "All temporary visitors", "Anyone with a U.S. work permit"]}, {"id": 65, "page": 9, "section": "Rights and Responsibilities", "q": "What are three rights of everyone living in the United States?", "answers": ["Freedom of expression", "Freedom of speech", "Freedom of assembly", "Freedom to petition the government", "Freedom of religion", "The right to bear arms"], "choices": ["Freedom of speech, freedom of religion, and freedom of assembly", "Freedom of speech, freedom of religion, and the right to serve as president", "Freedom of assembly, freedom of religion, and the right to vote in federal elections", "Freedom of speech, freedom of assembly, and the right to a U.S. passport"]}, {"id": 66, "page": 9, "section": "Rights and Responsibilities", "q": "What do we show loyalty to when we say the Pledge of Allegiance?", "answers": ["The United States", "The flag"], "choices": ["The United States and its flag", "One political party", "The president personally", "The armed forces of every nation"]}, {"id": 67, "page": 9, "section": "Rights and Responsibilities", "q": "Name two promises that new citizens make in the Oath of Allegiance.", "answers": ["Give up loyalty to other countries", "Defend the (U.S.) Constitution", "Obey the laws of the United States", "Serve in the military (if needed)", "Serve (help, do important work for) the nation (if needed)", "Be loyal to the United States"], "choices": ["Defend the Constitution and obey U.S. laws", "Defend the Constitution and always vote for one party", "Obey U.S. laws and run for office every year", "Be loyal to the United States and join a political party"]}, {"id": 68, "page": 9, "section": "Rights and Responsibilities", "q": "How can people become United States citizens?", "answers": ["Be born in the United States, under the conditions set by the 14th Amendment", "Naturalize", "Derive citizenship (under conditions set by Congress)"], "choices": ["Naturalize", "Buy a home in the United States", "Obtain a U.S. driver’s license", "Visit the United States on a tourist visa"]}, {"id": 69, "page": 10, "section": "Rights and Responsibilities", "q": "What are two examples of civic participation in the United States?", "answers": ["Vote", "Run for office", "Join a political party", "Help with a campaign", "Join a civic group", "Join a community group", "Give an elected official your opinion (on an issue)", "Contact elected officials", "Support or oppose an issue or policy", "Write to a newspaper"], "choices": ["Vote and contact an elected official about an issue", "Vote and renew a library card", "Join a political party and book a vacation", "Help with a campaign and buy a household appliance"]}, {"id": 70, "page": 10, "section": "Rights and Responsibilities", "q": "What is one way Americans can serve their country?", "answers": ["Vote", "Pay taxes", "Obey the law", "Serve in the military", "Run for office", "Work for local, state, or federal government"], "choices": ["Serve in the military", "Ignore a jury summons", "Evade federal income taxes", "Intimidate voters at the polls"]}, {"id": 71, "page": 10, "section": "Rights and Responsibilities", "q": "Why is it important to pay federal taxes?", "answers": ["Required by law", "All people pay to fund the federal government", "Required by the (U.S.) Constitution (16th Amendment)", "Civic duty"], "choices": ["Federal taxes help fund the federal government", "Paying taxes automatically grants citizenship", "Paying taxes replaces voter registration", "Only elected officials are required to pay federal taxes"]}, {"id": 72, "page": 10, "section": "Rights and Responsibilities", "q": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.", "answers": ["Required by law", "Civic duty", "Makes the draft fair, if needed"], "choices": ["Registration helps make a draft fair if one is needed", "It automatically enrolls everyone in active military service", "It registers everyone to vote", "It replaces the citizenship oath"]}, {"id": 73, "page": 11, "section": "Colonial Period and Independence", "q": "The colonists came to America for many reasons. Name one.", "answers": ["Freedom", "Political liberty", "Religious freedom", "Economic opportunity", "Escape persecution"], "choices": ["Religious freedom", "To vote in a U.S. presidential election", "To obtain Social Security benefits", "To sign up for the U.S. space program"]}, {"id": 74, "page": 11, "section": "Colonial Period and Independence", "q": "Who lived in America before the Europeans arrived?", "answers": ["American Indians", "Native Americans"], "choices": ["Native Americans", "European colonists", "English pilgrims", "Spanish conquistadors"]}, {"id": 75, "page": 11, "section": "Colonial Period and Independence", "q": "What group of people was taken and sold as slaves?", "answers": ["Africans", "People from Africa"], "choices": ["People from Africa", "English Puritans as a group", "Dutch governors as a group", "French missionaries as a group"]}, {"id": 76, "page": 11, "section": "Colonial Period and Independence", "q": "What war did the Americans fight to win independence from Britain?", "answers": ["American Revolution", "The (American) Revolutionary War", "War for (American) Independence"], "choices": ["The American Revolutionary War", "The War of 1812", "The Civil War", "The Spanish-American War"]}, {"id": 77, "page": 11, "section": "Colonial Period and Independence", "q": "Name one reason why the Americans declared independence from Britain.", "answers": ["High taxes", "Taxation without representation", "British soldiers stayed in Americans’ houses (boarding, quartering)", "They did not have self-government", "Boston Massacre", "Boston Tea Party (Tea Act)", "Stamp Act", "Sugar Act", "Townshend Acts", "Intolerable (Coercive) Acts"], "choices": ["Taxation without representation", "Disagreement over the Louisiana Purchase", "The attack on Pearl Harbor", "The passage of the 19th Amendment"]}, {"id": 78, "page": 11, "section": "Colonial Period and Independence", "q": "Who wrote the Declaration of Independence?", "answers": ["(Thomas) Jefferson"], "choices": ["Thomas Jefferson", "George Washington", "James Monroe", "Andrew Jackson"]}, {"id": 79, "page": 11, "section": "Colonial Period and Independence", "q": "When was the Declaration of Independence adopted?", "answers": ["July 4, 1776"], "choices": ["July 4, 1776", "July 4, 1787", "September 17, 1787", "April 9, 1865"]}, {"id": 80, "page": 12, "section": "Colonial Period and Independence", "q": "The American Revolution had many important events. Name one.", "answers": ["(Battle of) Bunker Hill", "Declaration of Independence", "Washington Crossing the Delaware (Battle of Trenton)", "(Battle of) Saratoga", "Valley Forge (Encampment)", "(Battle of) Yorktown (British surrender at Yorktown)"], "choices": ["The Battle of Saratoga", "The Battle of Gettysburg", "The attack on Pearl Harbor", "The Battle of New Orleans in 1815"]}, {"id": 81, "page": 12, "section": "Colonial Period and Independence", "q": "There were 13 original states. Name five.", "answers": ["New Hampshire", "Massachusetts", "Rhode Island", "Connecticut", "New York", "New Jersey", "Pennsylvania", "Delaware", "Maryland", "Virginia", "North Carolina", "South Carolina", "Georgia"], "choices": ["Virginia, Maryland, Delaware, Georgia, and New York", "Virginia, Maryland, Delaware, Georgia, and Ohio", "Virginia, Maryland, Delaware, Maine, and New York", "Virginia, Maryland, Vermont, Georgia, and New York"]}, {"id": 82, "page": 12, "section": "Colonial Period and Independence", "q": "What founding document was written in 1787?", "answers": ["(U.S.) Constitution"], "choices": ["The U.S. Constitution", "The Declaration of Independence", "The Articles of Confederation", "The Emancipation Proclamation"]}, {"id": 83, "page": 12, "section": "Colonial Period and Independence", "q": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.", "answers": ["(James) Madison", "(Alexander) Hamilton", "(John) Jay", "Publius"], "choices": ["Alexander Hamilton", "Thomas Jefferson", "Benjamin Franklin", "George Washington"]}, {"id": 84, "page": 12, "section": "Colonial Period and Independence", "q": "Why were the Federalist Papers important?", "answers": ["They helped people understand the (U.S.) Constitution.", "They supported passing the (U.S.) Constitution."], "choices": ["They explained and supported ratification of the U.S. Constitution", "They announced the colonies’ independence", "They issued the Emancipation Proclamation", "They admitted the first states after the Civil War"]}, {"id": 85, "page": 12, "section": "Colonial Period and Independence", "q": "Benjamin Franklin is famous for many things. Name one.", "answers": ["Founded the first free public libraries", "First Postmaster General of the United States", "Helped write the Declaration of Independence", "Inventor", "U.S. diplomat"], "choices": ["He was the first U.S. Postmaster General", "He was the first U.S. president", "He was the first chief justice", "He delivered the Gettysburg Address"]}, {"id": 86, "page": 13, "section": "Colonial Period and Independence", "q": "George Washington is famous for many things. Name one.", "answers": ["“Father of Our Country”", "First president of the United States", "General of the Continental Army", "President of the Constitutional Convention"], "choices": ["He was the first U.S. president", "He wrote the Declaration of Independence", "He purchased the Louisiana Territory", "He issued the Emancipation Proclamation"]}, {"id": 87, "page": 13, "section": "Colonial Period and Independence", "q": "Thomas Jefferson is famous for many things. Name one.", "answers": ["Writer of the Declaration of Independence", "Third president of the United States", "Doubled the size of the United States (Louisiana Purchase)", "First Secretary of State", "Founded the University of Virginia", "Writer of the Virginia Statute on Religious Freedom"], "choices": ["He wrote the Declaration of Independence", "He was the first Secretary of the Treasury", "He was the first president", "He wrote the Gettysburg Address"]}, {"id": 88, "page": 13, "section": "Colonial Period and Independence", "q": "James Madison is famous for many things. Name one.", "answers": ["“Father of the Constitution”", "Fourth president of the United States", "President during the War of 1812", "One of the writers of the Federalist Papers"], "choices": ["He was the fourth U.S. president", "He was the first Secretary of the Treasury", "He was the first chief justice", "He was president during the Civil War"]}, {"id": 89, "page": 13, "section": "Colonial Period and Independence", "q": "Alexander Hamilton is famous for many things. Name one.", "answers": ["First Secretary of the Treasury", "One of the writers of the Federalist Papers", "Helped establish the First Bank of the United States", "Aide to General George Washington", "Member of the Continental Congress"], "choices": ["He was the first Secretary of the Treasury", "He was the third U.S. president", "He was the first chief justice", "He issued the Emancipation Proclamation"]}, {"id": 90, "page": 13, "section": "1800s", "q": "What territory did the United States buy from France in 1803?", "answers": ["Louisiana Territory", "Louisiana"], "choices": ["The Louisiana Territory", "Alaska", "Florida", "The Oregon Territory"]}, {"id": 91, "page": 13, "section": "1800s", "q": "Name one war fought by the United States in the 1800s.", "answers": ["War of 1812", "Mexican-American War", "Civil War", "Spanish-American War"], "choices": ["The War of 1812", "The Revolutionary War", "World War I", "The Korean War"]}, {"id": 92, "page": 13, "section": "1800s", "q": "Name the U.S. war between the North and the South.", "answers": ["The Civil War"], "choices": ["The Civil War", "The Revolutionary War", "The Mexican-American War", "The Spanish-American War"]}, {"id": 93, "page": 14, "section": "1800s", "q": "The Civil War had many important events. Name one.", "answers": ["(Battle of) Fort Sumter", "Emancipation Proclamation", "(Battle of) Vicksburg", "(Battle of) Gettysburg", "Sherman’s March", "(Surrender at) Appomattox", "(Battle of) Antietam/Sharpsburg", "Lincoln was assassinated."], "choices": ["The Battle of Gettysburg", "The Battle of Bunker Hill", "The Battle of Saratoga", "The attack on Pearl Harbor"]}, {"id": 94, "page": 14, "section": "1800s", "q": "Abraham Lincoln is famous for many things. Name one.", "answers": ["Freed the slaves (Emancipation Proclamation)", "Saved (or preserved) the Union", "Led the United States during the Civil War", "16th president of the United States", "Delivered the Gettysburg Address"], "choices": ["He led the United States during the Civil War", "He wrote the Declaration of Independence", "He bought the Louisiana Territory", "He was the first Secretary of the Treasury"]}, {"id": 95, "page": 14, "section": "1800s", "q": "What did the Emancipation Proclamation do?", "answers": ["Freed the slaves", "Freed slaves in the Confederacy", "Freed slaves in the Confederate states", "Freed slaves in most Southern states"], "choices": ["It declared enslaved people in the rebelling Confederate states free", "It gave women the right to vote", "It granted independence to the thirteen colonies", "It made slavery legal in every state"]}, {"id": 96, "page": 14, "section": "1800s", "q": "What U.S. war ended slavery?", "answers": ["The Civil War"], "choices": ["The Civil War", "The War of 1812", "The Spanish-American War", "World War I"]}, {"id": 97, "page": 14, "section": "1800s", "q": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?", "answers": ["14th Amendment"], "choices": ["The 14th Amendment", "The 1st Amendment", "The 10th Amendment", "The 22nd Amendment"]}, {"id": 98, "page": 14, "section": "1800s", "q": "When did all men get the right to vote?", "answers": ["After the Civil War", "During Reconstruction", "(With the) 15th Amendment", "1870"], "choices": ["1870, with the 15th Amendment", "1776, with the Declaration of Independence", "1787, at the Constitutional Convention", "1920, with the 19th Amendment"]}, {"id": 99, "page": 14, "section": "1800s", "q": "Name one leader of the women’s rights movement in the 1800s.", "answers": ["Susan B. Anthony", "Elizabeth Cady Stanton", "Sojourner Truth", "Harriet Tubman", "Lucretia Mott", "Lucy Stone"], "choices": ["Susan B. Anthony", "Sandra Day O’Connor", "Rosa Parks", "Eleanor Roosevelt"]}, {"id": 100, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Name one war fought by the United States in the 1900s.", "answers": ["World War I", "World War II", "Korean War", "Vietnam War", "(Persian) Gulf War"], "choices": ["The Korean War", "The Civil War", "The War of 1812", "The Mexican-American War"]}, {"id": 101, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter World War I?", "answers": ["Because Germany attacked U.S. (civilian) ships", "To support the Allied Powers (England, France, Italy, and Russia)", "To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria)"], "choices": ["Germany attacked U.S. civilian ships", "Japan attacked Pearl Harbor", "Iraq invaded Kuwait", "British troops occupied Boston"]}, {"id": 102, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "When did all women get the right to vote?", "answers": ["1920", "After World War I", "(With the) 19th Amendment"], "choices": ["1920, with the 19th Amendment", "1870, with the 15th Amendment", "1865, with the 13th Amendment", "1971, with the 26th Amendment"]}, {"id": 103, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "What was the Great Depression?", "answers": ["Longest economic recession in modern history"], "choices": ["A severe, prolonged economic downturn", "A military conflict in Europe", "A movement to ratify the Constitution", "A plan to build interstate highways"]}, {"id": 104, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "When did the Great Depression start?", "answers": ["The Great Crash (1929)"], "choices": ["The stock market crash of 1929", "The attack on Pearl Harbor in 1941", "The end of World War II in 1945", "The banking panic of 1907"]}, {"id": 105, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Who was president during the Great Depression and World War II?", "answers": ["(Franklin) Roosevelt"], "choices": ["Franklin D. Roosevelt", "Theodore Roosevelt", "Woodrow Wilson", "Dwight D. Eisenhower"]}, {"id": 106, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter World War II?", "answers": ["(Bombing of) Pearl Harbor", "Japanese attacked Pearl Harbor", "To support the Allied Powers (England, France, and Russia)", "To oppose the Axis Powers (Germany, Italy, and Japan)"], "choices": ["Japan attacked Pearl Harbor", "Germany sank U.S. ships during World War I", "Iraq invaded Kuwait", "North Korea invaded South Korea"]}, {"id": 107, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Dwight Eisenhower is famous for many things. Name one.", "answers": ["General during World War II", "President at the end of (during) the Korean War", "34th president of the United States"], "choices": ["He was a general during World War II", "He was president during World War I", "He wrote the Declaration of Independence", "He was the first chief justice"]}, {"id": 108, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Who was the United States’ main rival during the Cold War?", "answers": ["Soviet Union", "USSR", "Russia"], "choices": ["The Soviet Union", "Canada", "France", "Mexico"]}, {"id": 109, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "During the Cold War, what was one main concern of the United States?", "answers": ["Communism", "Nuclear war"], "choices": ["The spread of communism", "British taxes on tea", "The admission of the original 13 states", "Disputes over ratifying the Bill of Rights"]}, {"id": 110, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Korean War?", "answers": ["To stop the spread of communism"], "choices": ["To stop the spread of communism", "To win independence from Britain", "To force Iraqi troops from Kuwait", "To gain the Louisiana Territory"]}, {"id": 111, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Vietnam War?", "answers": ["To stop the spread of communism"], "choices": ["To stop the spread of communism", "To end British taxation of the colonies", "To remove Iraqi troops from Kuwait", "To fight the Axis Powers in World War II"]}, {"id": 112, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "What did the civil rights movement do?", "answers": ["Fought to end racial discrimination"], "choices": ["It fought to end racial discrimination", "It fought to end independence from Britain", "It established the Electoral College", "It created the first national bank"]}, {"id": 113, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Martin Luther King, Jr. is famous for many things. Name one.", "answers": ["Fought for civil rights", "Worked for equality for all Americans", "Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”"], "choices": ["He fought for civil rights and equality", "He was the first African American Supreme Court justice", "He issued the Emancipation Proclamation", "He wrote the 19th Amendment"]}, {"id": 114, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Persian Gulf War?", "answers": ["To force the Iraqi military from Kuwait"], "choices": ["To force the Iraqi military out of Kuwait", "To liberate France from Nazi occupation", "To stop North Korea’s invasion of South Korea", "To win independence from Britain"]}, {"id": 115, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "What major event happened on September 11, 2001 in the United States?", "answers": ["Terrorists attacked the United States", "Terrorists took over two planes and crashed them into the World Trade Center in New York City", "Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia", "Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania"], "choices": ["Terrorists attacked the United States", "Japan attacked Pearl Harbor", "The Berlin Wall fell", "The United States entered World War I"]}, {"id": 116, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Name one U.S. military conflict after the September 11, 2001 attacks.", "answers": ["(Global) War on Terror", "War in Afghanistan", "War in Iraq"], "choices": ["The War in Afghanistan", "The Korean War", "The Vietnam War", "The Spanish-American War"]}, {"id": 117, "page": 17, "section": "Recent American History and Other Important Historical Information", "q": "Name one American Indian tribe in the United States.", "answers": ["Apache", "Blackfeet", "Cayuga", "Cherokee", "Cheyenne", "Chippewa", "Choctaw", "Creek", "Crow", "Hopi", "Huron", "Inupiat", "Lakota", "Mohawk", "Mohegan", "Navajo", "Oneida", "Onondaga", "Pueblo", "Seminole", "Seneca", "Shawnee", "Sioux", "Teton", "Tuscarora"], "choices": ["Cherokee", "Māori", "Sámi", "Ainu"]}, {"id": 118, "page": 17, "section": "Recent American History and Other Important Historical Information", "q": "Name one example of an American innovation.", "answers": ["Light bulb", "Automobile (cars, internal combustion engine)", "Skyscrapers", "Airplane", "Assembly line", "Landing on the moon", "Integrated circuit (IC)"], "choices": ["The airplane", "The ancient Egyptian calendar", "The Gutenberg printing press", "Roman aqueducts"]}, {"id": 119, "page": 18, "section": "Symbols", "q": "What is the capital of the United States?", "answers": ["Washington, D.C."], "choices": ["Washington, D.C.", "New York City", "Philadelphia", "Boston"]}, {"id": 120, "page": 18, "section": "Symbols", "q": "Where is the Statue of Liberty?", "answers": ["New York (Harbor)", "Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).]"], "choices": ["Liberty Island in New York Harbor", "Ellis Island", "Staten Island", "Long Island"]}, {"id": 121, "page": 18, "section": "Symbols", "q": "Why does the flag have 13 stripes?", "answers": ["(Because there were) 13 original colonies", "(Because the stripes) represent the original colonies"], "choices": ["They represent the 13 original colonies", "They represent the first 13 presidents", "They represent 13 constitutional amendments", "They represent 13 branches of government"]}, {"id": 122, "page": 18, "section": "Symbols", "q": "Why does the flag have 50 stars?", "answers": ["(Because there is) one star for each state", "(Because) each star represents a state", "(Because there are) 50 states"], "choices": ["There is one star for each state", "They represent 50 presidents", "There is one star for each senator", "They represent 50 original colonies"]}, {"id": 123, "page": 18, "section": "Symbols", "q": "What is the name of the national anthem?", "answers": ["The Star-Spangled Banner"], "choices": ["The Star-Spangled Banner", "America the Beautiful", "My Country, ’Tis of Thee", "This Land Is Your Land"]}, {"id": 124, "page": 18, "section": "Symbols", "q": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?", "answers": ["Out of many, one", "We all become one"], "choices": ["Out of many, one", "In God we trust", "Give me liberty", "By land and by sea"]}, {"id": 125, "page": 19, "section": "Holidays", "q": "What is Independence Day?", "answers": ["A holiday to celebrate U.S. independence (from Britain)", "The country’s birthday"], "choices": ["A celebration of U.S. independence from Britain", "A day honoring the signing of the Constitution", "A day honoring the end of the Civil War", "A celebration of the first presidential election"]}, {"id": 126, "page": 19, "section": "Holidays", "q": "Name three national U.S. holidays.", "answers": ["New Year’s Day", "Martin Luther King, Jr. Day", "Presidents Day (Washington’s Birthday)", "Memorial Day", "Juneteenth", "Independence Day", "Labor Day", "Columbus Day", "Veterans Day", "Thanksgiving Day", "Christmas Day"], "choices": ["Memorial Day, Independence Day, and Labor Day", "Memorial Day, Independence Day, and Valentine’s Day", "Memorial Day, Halloween, and Labor Day", "Earth Day, Independence Day, and Labor Day"]}, {"id": 127, "page": 19, "section": "Holidays", "q": "What is Memorial Day?", "answers": ["A holiday to honor soldiers who died in military service"], "choices": ["A day to honor those who died in military service", "A day to celebrate the adoption of the Constitution", "A day to honor every U.S. president", "A day to celebrate independence from Britain"]}, {"id": 128, "page": 19, "section": "Holidays", "q": "What is Veterans Day?", "answers": ["A holiday to honor people in the (U.S.) military", "A holiday to honor people who have served (in the U.S. military)"], "choices": ["A day to honor people who have served in the U.S. military", "A day to celebrate the country’s independence", "A day to honor the signing of the Constitution", "A day to celebrate the start of the Revolutionary War"]}]</script>
+<footer><span>2025 civics study guide</span><a id="guide" href="https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf" target="_blank" rel="noopener">Open USCIS PDF ↗</a></footer>
+<dialog id="settings"><div class="dialogHead"><h2>Personal answers</h2><button id="closeSettings" class="light" aria-label="Close personal answers">Close</button></div><p class="muted">Separate alternative answers with a semicolon. Check current officeholders before your interview. These answers stay in this browser.</p><form id="answerForm"></form></dialog>
+<script type="application/json" id="bank">[
+{"id": 1, "page": 2, "section": "Principles of American Government", "q": "What is the form of government of the United States?", "answers": ["Republic", "Constitution-based federal republic", "Representative democracy"]},
+{"id": 2, "page": 2, "section": "Principles of American Government", "q": "What is the supreme law of the land?", "answers": ["(U.S.) Constitution"], "star": true},
+{"id": 3, "page": 2, "section": "Principles of American Government", "q": "Name one thing the U.S. Constitution does.", "answers": ["Forms the government", "Defines powers of government", "Defines the parts of government", "Protects the rights of the people"]},
+{"id": 4, "page": 2, "section": "Principles of American Government", "q": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?", "answers": ["Self-government", "Popular sovereignty", "Consent of the governed", "People should govern themselves", "(Example of) social contract"]},
+{"id": 5, "page": 2, "section": "Principles of American Government", "q": "How are changes made to the U.S. Constitution?", "answers": ["Amendments", "The amendment process"]},
+{"id": 6, "page": 2, "section": "Principles of American Government", "q": "What does the Bill of Rights protect?", "answers": ["(The basic) rights of Americans", "(The basic) rights of people living in the United States"]},
+{"id": 7, "page": 2, "section": "Principles of American Government", "q": "How many amendments does the U.S. Constitution have?", "answers": ["Twenty-seven (27)"], "star": true},
+{"id": 8, "page": 2, "section": "Principles of American Government", "q": "Why is the Declaration of Independence important?", "answers": ["It says America is free from British control.", "It says all people are created equal.", "It identifies inherent rights.", "It identifies individual freedoms."]},
+{"id": 9, "page": 3, "section": "Principles of American Government", "q": "What founding document said the American colonies were free from Britain?", "answers": ["Declaration of Independence"]},
+{"id": 10, "page": 3, "section": "Principles of American Government", "q": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.", "answers": ["Equality", "Liberty", "Social contract", "Natural rights", "Limited government", "Self-government"]},
+{"id": 11, "page": 3, "section": "Principles of American Government", "q": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?", "answers": ["Declaration of Independence"]},
+{"id": 12, "page": 3, "section": "Principles of American Government", "q": "What is the economic system of the United States?", "answers": ["Capitalism", "Free market economy"], "star": true},
+{"id": 13, "page": 3, "section": "Principles of American Government", "q": "What is the rule of law?", "answers": ["Everyone must follow the law.", "Leaders must obey the law.", "Government must obey the law.", "No one is above the law."]},
+{"id": 14, "page": 3, "section": "Principles of American Government", "q": "Many documents influenced the U.S. Constitution. Name one.", "answers": ["Declaration of Independence", "Articles of Confederation", "Federalist Papers", "Anti-Federalist Papers", "Virginia Declaration of Rights", "Fundamental Orders of Connecticut", "Mayflower Compact", "Iroquois Great Law of Peace"]},
+{"id": 15, "page": 3, "section": "Principles of American Government", "q": "There are three branches of government. Why?", "answers": ["So one part does not become too powerful", "Checks and balances", "Separation of powers"]},
+{"id": 16, "page": 4, "section": "System of Government", "q": "Name the three branches of government.", "answers": ["Legislative, executive, and judicial", "Congress, president, and the courts"]},
+{"id": 17, "page": 4, "section": "System of Government", "q": "The President of the United States is in charge of which branch of government?", "answers": ["Executive branch"]},
+{"id": 18, "page": 4, "section": "System of Government", "q": "What part of the federal government writes laws?", "answers": ["(U.S.) Congress", "(U.S. or national) legislature", "Legislative branch"]},
+{"id": 19, "page": 4, "section": "System of Government", "q": "What are the two parts of the U.S. Congress?", "answers": ["Senate and House (of Representatives)"]},
+{"id": 20, "page": 4, "section": "System of Government", "q": "Name one power of the U.S. Congress.", "answers": ["Writes laws", "Declares war", "Makes the federal budget"], "star": true},
+{"id": 21, "page": 4, "section": "System of Government", "q": "How many U.S. senators are there?", "answers": ["One hundred (100)"]},
+{"id": 22, "page": 4, "section": "System of Government", "q": "How long is a term for a U.S. senator?", "answers": ["Six (6) years"]},
+{"id": 23, "page": 4, "section": "System of Government", "q": "Who is one of your state’s U.S. senators now?", "answers": ["Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]"]},
+{"id": 24, "page": 4, "section": "System of Government", "q": "How many voting members are in the House of Representatives?", "answers": ["Four hundred thirty-five (435)"]},
+{"id": 25, "page": 4, "section": "System of Government", "q": "How long is a term for a member of the House of Representatives?", "answers": ["Two (2) years"]},
+{"id": 26, "page": 4, "section": "System of Government", "q": "Why do U.S. representatives serve shorter terms than U.S. senators?", "answers": ["To more closely follow public opinion"]},
+{"id": 27, "page": 4, "section": "System of Government", "q": "How many senators does each state have?", "answers": ["Two (2)"]},
+{"id": 28, "page": 5, "section": "System of Government", "q": "Why does each state have two senators?", "answers": ["Equal representation (for small states)", "The Great Compromise (Connecticut Compromise)"]},
+{"id": 29, "page": 5, "section": "System of Government", "q": "Name your U.S. representative.", "answers": ["Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]"]},
+{"id": 30, "page": 5, "section": "System of Government", "q": "What is the name of the Speaker of the House of Representatives now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives."], "star": true},
+{"id": 31, "page": 5, "section": "System of Government", "q": "Who does a U.S. senator represent?", "answers": ["Citizens of their state", "People of their state"]},
+{"id": 32, "page": 5, "section": "System of Government", "q": "Who elects U.S. senators?", "answers": ["Citizens from their state"]},
+{"id": 33, "page": 5, "section": "System of Government", "q": "Who does a member of the House of Representatives represent?", "answers": ["Citizens in their (congressional) district", "Citizens in their district", "People from their (congressional) district", "People in their district"]},
+{"id": 34, "page": 5, "section": "System of Government", "q": "Who elects members of the House of Representatives?", "answers": ["Citizens from their (congressional) district"]},
+{"id": 35, "page": 5, "section": "System of Government", "q": "Some states have more representatives than other states. Why?", "answers": ["(Because of) the state’s population", "(Because) they have more people", "(Because) some states have more people"]},
+{"id": 36, "page": 5, "section": "System of Government", "q": "The President of the United States is elected for how many years?", "answers": ["Four (4) years"], "star": true},
+{"id": 37, "page": 5, "section": "System of Government", "q": "The President of the United States can serve only two terms. Why?", "answers": ["(Because of) the 22nd Amendment", "To keep the president from becoming too powerful"]},
+{"id": 38, "page": 5, "section": "System of Government", "q": "What is the name of the President of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the President of the United States."], "star": true},
+{"id": 39, "page": 6, "section": "System of Government", "q": "What is the name of the Vice President of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States."], "star": true},
+{"id": 40, "page": 6, "section": "System of Government", "q": "If the president can no longer serve, who becomes president?", "answers": ["The Vice President (of the United States)"]},
+{"id": 41, "page": 6, "section": "System of Government", "q": "Name one power of the president.", "answers": ["Signs bills into law", "Vetoes bills", "Enforces laws", "Commander in Chief (of the military)", "Chief diplomat", "Appoints federal judges"]},
+{"id": 42, "page": 6, "section": "System of Government", "q": "Who is Commander in Chief of the U.S. military?", "answers": ["The President (of the United States)"]},
+{"id": 43, "page": 6, "section": "System of Government", "q": "Who signs bills to become laws?", "answers": ["The President (of the United States)"]},
+{"id": 44, "page": 6, "section": "System of Government", "q": "Who vetoes bills?", "answers": ["The President (of the United States)"], "star": true},
+{"id": 45, "page": 6, "section": "System of Government", "q": "Who appoints federal judges?", "answers": ["The President (of the United States)"]},
+{"id": 46, "page": 6, "section": "System of Government", "q": "The executive branch has many parts. Name one.", "answers": ["President (of the United States)", "Cabinet", "Federal departments and agencies"]},
+{"id": 47, "page": 6, "section": "System of Government", "q": "What does the President’s Cabinet do?", "answers": ["Advises the President (of the United States)"]},
+{"id": 48, "page": 7, "section": "System of Government", "q": "What are two Cabinet-level positions?", "answers": ["Attorney General", "Secretary of Agriculture", "Secretary of Commerce", "Secretary of Education", "Secretary of Energy", "Secretary of Health and Human Services", "Secretary of Homeland Security", "Secretary of Housing and Urban Development", "Secretary of the Interior", "Secretary of Labor", "Secretary of State", "Secretary of Transportation", "Secretary of the Treasury", "Secretary of Veterans Affairs", "Secretary of War (Defense)", "Vice-President", "Administrator of the Environmental Protection Agency", "Administrator of the Small Business Administration", "Director of the Central Intelligence Agency", "Director of the Office of Management and Budget", "Director of National Intelligence", "United States Trade Representative"]},
+{"id": 49, "page": 7, "section": "System of Government", "q": "Why is the Electoral College important?", "answers": ["It decides who is elected president.", "It provides a compromise between the popular election of the president and congressional selection."]},
+{"id": 50, "page": 7, "section": "System of Government", "q": "What is one part of the judicial branch?", "answers": ["Supreme Court", "Federal Courts"]},
+{"id": 51, "page": 7, "section": "System of Government", "q": "What does the judicial branch do?", "answers": ["Reviews laws", "Explains laws", "Resolves disputes (disagreements) about the law", "Decides if a law goes against the (U.S.) Constitution"]},
+{"id": 52, "page": 7, "section": "System of Government", "q": "What is the highest court in the United States?", "answers": ["Supreme Court"], "star": true},
+{"id": 53, "page": 8, "section": "System of Government", "q": "How many seats are on the Supreme Court?", "answers": ["Nine (9)"]},
+{"id": 54, "page": 8, "section": "System of Government", "q": "How many Supreme Court justices are usually needed to decide a case?", "answers": ["Five (5)"]},
+{"id": 55, "page": 8, "section": "System of Government", "q": "How long do Supreme Court justices serve?", "answers": ["(For) life", "Lifetime appointment", "(Until) retirement"]},
+{"id": 56, "page": 8, "section": "System of Government", "q": "Supreme Court justices serve for life. Why?", "answers": ["To be independent (of politics)", "To limit outside (political) influence"]},
+{"id": 57, "page": 8, "section": "System of Government", "q": "Who is the Chief Justice of the United States now?", "answers": ["Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States."]},
+{"id": 58, "page": 8, "section": "System of Government", "q": "Name one power that is only for the federal government.", "answers": ["Print paper money", "Mint coins", "Declare war", "Create an army", "Make treaties", "Set foreign policy"]},
+{"id": 59, "page": 8, "section": "System of Government", "q": "Name one power that is only for the states.", "answers": ["Provide schooling and education", "Provide protection (police)", "Provide safety (fire departments)", "Give a driver’s license", "Approve zoning and land use"]},
+{"id": 60, "page": 8, "section": "System of Government", "q": "What is the purpose of the 10th Amendment?", "answers": ["(It states that the) powers not given to the federal government belong to the states or to the people."]},
+{"id": 61, "page": 8, "section": "System of Government", "q": "Who is the governor of your state now?", "answers": ["Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]"], "star": true},
+{"id": 62, "page": 8, "section": "System of Government", "q": "What is the capital of your state?", "answers": ["Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]"]},
+{"id": 63, "page": 9, "section": "Rights and Responsibilities", "q": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.", "answers": ["Citizens eighteen (18) and older (can vote).", "You don’t have to pay (a poll tax) to vote.", "Any citizen can vote. (Women and men can vote.)", "A male citizen of any race (can vote)."]},
+{"id": 64, "page": 9, "section": "Rights and Responsibilities", "q": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?", "answers": ["Citizens", "Citizens of the United States", "U.S. citizens"]},
+{"id": 65, "page": 9, "section": "Rights and Responsibilities", "q": "What are three rights of everyone living in the United States?", "answers": ["Freedom of expression", "Freedom of speech", "Freedom of assembly", "Freedom to petition the government", "Freedom of religion", "The right to bear arms"]},
+{"id": 66, "page": 9, "section": "Rights and Responsibilities", "q": "What do we show loyalty to when we say the Pledge of Allegiance?", "answers": ["The United States", "The flag"], "star": true},
+{"id": 67, "page": 9, "section": "Rights and Responsibilities", "q": "Name two promises that new citizens make in the Oath of Allegiance.", "answers": ["Give up loyalty to other countries", "Defend the (U.S.) Constitution", "Obey the laws of the United States", "Serve in the military (if needed)", "Serve (help, do important work for) the nation (if needed)", "Be loyal to the United States"]},
+{"id": 68, "page": 9, "section": "Rights and Responsibilities", "q": "How can people become United States citizens?", "answers": ["Be born in the United States, under the conditions set by the 14th Amendment", "Naturalize", "Derive citizenship (under conditions set by Congress)"]},
+{"id": 69, "page": 10, "section": "Rights and Responsibilities", "q": "What are two examples of civic participation in the United States?", "answers": ["Vote", "Run for office", "Join a political party", "Help with a campaign", "Join a civic group", "Join a community group", "Give an elected official your opinion (on an issue)", "Contact elected officials", "Support or oppose an issue or policy", "Write to a newspaper"]},
+{"id": 70, "page": 10, "section": "Rights and Responsibilities", "q": "What is one way Americans can serve their country?", "answers": ["Vote", "Pay taxes", "Obey the law", "Serve in the military", "Run for office", "Work for local, state, or federal government"]},
+{"id": 71, "page": 10, "section": "Rights and Responsibilities", "q": "Why is it important to pay federal taxes?", "answers": ["Required by law", "All people pay to fund the federal government", "Required by the (U.S.) Constitution (16th Amendment)", "Civic duty"]},
+{"id": 72, "page": 10, "section": "Rights and Responsibilities", "q": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.", "answers": ["Required by law", "Civic duty", "Makes the draft fair, if needed"]},
+{"id": 73, "page": 11, "section": "Colonial Period and Independence", "q": "The colonists came to America for many reasons. Name one.", "answers": ["Freedom", "Political liberty", "Religious freedom", "Economic opportunity", "Escape persecution"]},
+{"id": 74, "page": 11, "section": "Colonial Period and Independence", "q": "Who lived in America before the Europeans arrived?", "answers": ["American Indians", "Native Americans"], "star": true},
+{"id": 75, "page": 11, "section": "Colonial Period and Independence", "q": "What group of people was taken and sold as slaves?", "answers": ["Africans", "People from Africa"]},
+{"id": 76, "page": 11, "section": "Colonial Period and Independence", "q": "What war did the Americans fight to win independence from Britain?", "answers": ["American Revolution", "The (American) Revolutionary War", "War for (American) Independence"]},
+{"id": 77, "page": 11, "section": "Colonial Period and Independence", "q": "Name one reason why the Americans declared independence from Britain.", "answers": ["High taxes", "Taxation without representation", "British soldiers stayed in Americans’ houses (boarding, quartering)", "They did not have self-government", "Boston Massacre", "Boston Tea Party (Tea Act)", "Stamp Act", "Sugar Act", "Townshend Acts", "Intolerable (Coercive) Acts"]},
+{"id": 78, "page": 11, "section": "Colonial Period and Independence", "q": "Who wrote the Declaration of Independence?", "answers": ["(Thomas) Jefferson"], "star": true},
+{"id": 79, "page": 11, "section": "Colonial Period and Independence", "q": "When was the Declaration of Independence adopted?", "answers": ["July 4, 1776"]},
+{"id": 80, "page": 12, "section": "Colonial Period and Independence", "q": "The American Revolution had many important events. Name one.", "answers": ["(Battle of) Bunker Hill", "Declaration of Independence", "Washington Crossing the Delaware (Battle of Trenton)", "(Battle of) Saratoga", "Valley Forge (Encampment)", "(Battle of) Yorktown (British surrender at Yorktown)"]},
+{"id": 81, "page": 12, "section": "Colonial Period and Independence", "q": "There were 13 original states. Name five.", "answers": ["New Hampshire", "Massachusetts", "Rhode Island", "Connecticut", "New York", "New Jersey", "Pennsylvania", "Delaware", "Maryland", "Virginia", "North Carolina", "South Carolina", "Georgia"]},
+{"id": 82, "page": 12, "section": "Colonial Period and Independence", "q": "What founding document was written in 1787?", "answers": ["(U.S.) Constitution"]},
+{"id": 83, "page": 12, "section": "Colonial Period and Independence", "q": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.", "answers": ["(James) Madison", "(Alexander) Hamilton", "(John) Jay", "Publius"]},
+{"id": 84, "page": 12, "section": "Colonial Period and Independence", "q": "Why were the Federalist Papers important?", "answers": ["They helped people understand the (U.S.) Constitution.", "They supported passing the (U.S.) Constitution."]},
+{"id": 85, "page": 12, "section": "Colonial Period and Independence", "q": "Benjamin Franklin is famous for many things. Name one.", "answers": ["Founded the first free public libraries", "First Postmaster General of the United States", "Helped write the Declaration of Independence", "Inventor", "U.S. diplomat"]},
+{"id": 86, "page": 13, "section": "Colonial Period and Independence", "q": "George Washington is famous for many things. Name one.", "answers": ["“Father of Our Country”", "First president of the United States", "General of the Continental Army", "President of the Constitutional Convention"], "star": true},
+{"id": 87, "page": 13, "section": "Colonial Period and Independence", "q": "Thomas Jefferson is famous for many things. Name one.", "answers": ["Writer of the Declaration of Independence", "Third president of the United States", "Doubled the size of the United States (Louisiana Purchase)", "First Secretary of State", "Founded the University of Virginia", "Writer of the Virginia Statute on Religious Freedom"]},
+{"id": 88, "page": 13, "section": "Colonial Period and Independence", "q": "James Madison is famous for many things. Name one.", "answers": ["“Father of the Constitution”", "Fourth president of the United States", "President during the War of 1812", "One of the writers of the Federalist Papers"]},
+{"id": 89, "page": 13, "section": "Colonial Period and Independence", "q": "Alexander Hamilton is famous for many things. Name one.", "answers": ["First Secretary of the Treasury", "One of the writers of the Federalist Papers", "Helped establish the First Bank of the United States", "Aide to General George Washington", "Member of the Continental Congress"]},
+{"id": 90, "page": 13, "section": "1800s", "q": "What territory did the United States buy from France in 1803?", "answers": ["Louisiana Territory", "Louisiana"]},
+{"id": 91, "page": 13, "section": "1800s", "q": "Name one war fought by the United States in the 1800s.", "answers": ["War of 1812", "Mexican-American War", "Civil War", "Spanish-American War"]},
+{"id": 92, "page": 13, "section": "1800s", "q": "Name the U.S. war between the North and the South.", "answers": ["The Civil War"]},
+{"id": 93, "page": 14, "section": "1800s", "q": "The Civil War had many important events. Name one.", "answers": ["(Battle of) Fort Sumter", "Emancipation Proclamation", "(Battle of) Vicksburg", "(Battle of) Gettysburg", "Sherman’s March", "(Surrender at) Appomattox", "(Battle of) Antietam/Sharpsburg", "Lincoln was assassinated."]},
+{"id": 94, "page": 14, "section": "1800s", "q": "Abraham Lincoln is famous for many things. Name one.", "answers": ["Freed the slaves (Emancipation Proclamation)", "Saved (or preserved) the Union", "Led the United States during the Civil War", "16th president of the United States", "Delivered the Gettysburg Address"], "star": true},
+{"id": 95, "page": 14, "section": "1800s", "q": "What did the Emancipation Proclamation do?", "answers": ["Freed the slaves", "Freed slaves in the Confederacy", "Freed slaves in the Confederate states", "Freed slaves in most Southern states"]},
+{"id": 96, "page": 14, "section": "1800s", "q": "What U.S. war ended slavery?", "answers": ["The Civil War"]},
+{"id": 97, "page": 14, "section": "1800s", "q": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?", "answers": ["14th Amendment"]},
+{"id": 98, "page": 14, "section": "1800s", "q": "When did all men get the right to vote?", "answers": ["After the Civil War", "During Reconstruction", "(With the) 15th Amendment", "1870"]},
+{"id": 99, "page": 14, "section": "1800s", "q": "Name one leader of the women’s rights movement in the 1800s.", "answers": ["Susan B. Anthony", "Elizabeth Cady Stanton", "Sojourner Truth", "Harriet Tubman", "Lucretia Mott", "Lucy Stone"]},
+{"id": 100, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Name one war fought by the United States in the 1900s.", "answers": ["World War I", "World War II", "Korean War", "Vietnam War", "(Persian) Gulf War"]},
+{"id": 101, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter World War I?", "answers": ["Because Germany attacked U.S. (civilian) ships", "To support the Allied Powers (England, France, Italy, and Russia)", "To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria)"]},
+{"id": 102, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "When did all women get the right to vote?", "answers": ["1920", "After World War I", "(With the) 19th Amendment"]},
+{"id": 103, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "What was the Great Depression?", "answers": ["Longest economic recession in modern history"]},
+{"id": 104, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "When did the Great Depression start?", "answers": ["The Great Crash (1929)", "Stock market crash of 1929"]},
+{"id": 105, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Who was president during the Great Depression and World War II?", "answers": ["(Franklin) Roosevelt"]},
+{"id": 106, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter World War II?", "answers": ["(Bombing of) Pearl Harbor", "Japanese attacked Pearl Harbor", "To support the Allied Powers (England, France, and Russia)", "To oppose the Axis Powers (Germany, Italy, and Japan)"]},
+{"id": 107, "page": 15, "section": "Recent American History and Other Important Historical Information", "q": "Dwight Eisenhower is famous for many things. Name one.", "answers": ["General during World War II", "President at the end of (during) the Korean War", "34th president of the United States", "Signed the Federal-Aid Highway Act of 1956 (Created the Interstate System)"]},
+{"id": 108, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Who was the United States’ main rival during the Cold War?", "answers": ["Soviet Union", "USSR", "Russia"]},
+{"id": 109, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "During the Cold War, what was one main concern of the United States?", "answers": ["Communism", "Nuclear war"]},
+{"id": 110, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Korean War?", "answers": ["To stop the spread of communism"]},
+{"id": 111, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Vietnam War?", "answers": ["To stop the spread of communism"]},
+{"id": 112, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "What did the civil rights movement do?", "answers": ["Fought to end racial discrimination"]},
+{"id": 113, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Martin Luther King, Jr. is famous for many things. Name one.", "answers": ["Fought for civil rights", "Worked for equality for all Americans", "Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”"], "star": true},
+{"id": 114, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Why did the United States enter the Persian Gulf War?", "answers": ["To force the Iraqi military from Kuwait"]},
+{"id": 115, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "What major event happened on September 11, 2001 in the United States?", "answers": ["Terrorists attacked the United States", "Terrorists took over two planes and crashed them into the World Trade Center in New York City", "Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia", "Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania"], "star": true},
+{"id": 116, "page": 16, "section": "Recent American History and Other Important Historical Information", "q": "Name one U.S. military conflict after the September 11, 2001 attacks.", "answers": ["(Global) War on Terror", "War in Afghanistan", "War in Iraq"]},
+{"id": 117, "page": 17, "section": "Recent American History and Other Important Historical Information", "q": "Name one American Indian tribe in the United States.", "answers": ["Apache", "Blackfeet", "Cayuga", "Cherokee", "Cheyenne", "Chippewa", "Choctaw", "Creek", "Crow", "Hopi", "Huron", "Inupiat", "Lakota", "Mohawk", "Mohegan", "Navajo", "Oneida", "Onondaga", "Pueblo", "Seminole", "Seneca", "Shawnee", "Sioux", "Teton", "Tuscarora"], "note": "For a complete list of tribes, please visit bia.gov."},
+{"id": 118, "page": 17, "section": "Recent American History and Other Important Historical Information", "q": "Name one example of an American innovation.", "answers": ["Light bulb", "Automobile (cars, internal combustion engine)", "Skyscrapers", "Airplane", "Assembly line", "Landing on the moon", "Integrated circuit (IC)"]},
+{"id": 119, "page": 18, "section": "Symbols", "q": "What is the capital of the United States?", "answers": ["Washington, D.C."]},
+{"id": 120, "page": 18, "section": "Symbols", "q": "Where is the Statue of Liberty?", "answers": ["New York (Harbor)", "Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).]"]},
+{"id": 121, "page": 18, "section": "Symbols", "q": "Why does the flag have 13 stripes?", "answers": ["(Because there were) 13 original colonies", "(Because the stripes) represent the original colonies"], "star": true},
+{"id": 122, "page": 18, "section": "Symbols", "q": "Why does the flag have 50 stars?", "answers": ["(Because there is) one star for each state", "(Because) each star represents a state", "(Because there are) 50 states"]},
+{"id": 123, "page": 18, "section": "Symbols", "q": "What is the name of the national anthem?", "answers": ["The Star-Spangled Banner"]},
+{"id": 124, "page": 18, "section": "Symbols", "q": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?", "answers": ["Out of many, one", "We all become one"]},
+{"id": 125, "page": 19, "section": "Holidays", "q": "What is Independence Day?", "answers": ["A holiday to celebrate U.S. independence (from Britain)", "The country’s birthday"]},
+{"id": 126, "page": 19, "section": "Holidays", "q": "Name three national U.S. holidays.", "answers": ["New Year’s Day", "Martin Luther King, Jr. Day", "Presidents Day (Washington’s Birthday)", "Memorial Day", "Juneteenth", "Independence Day", "Labor Day", "Columbus Day", "Veterans Day", "Thanksgiving Day", "Christmas Day"], "star": true},
+{"id": 127, "page": 19, "section": "Holidays", "q": "What is Memorial Day?", "answers": ["A holiday to honor soldiers who died in military service"]},
+{"id": 128, "page": 19, "section": "Holidays", "q": "What is Veterans Day?", "answers": ["A holiday to honor people in the (U.S.) military", "A holiday to honor people who have served (in the U.S. military)"]}
+]</script>
 <script>'use strict';
 const bank = JSON.parse(document.getElementById('bank').textContent);
 const main = document.getElementById('main');
@@ -49,7 +281,7 @@ function shuffle(array) {
 }
 const localIDs=[23,29,61,62];
 const officials={
-  23:['One of your U.S. senators','https://www.senate.gov/senators/senators-contact.htm','Find your senator'],
+  23:['Your U.S. senators (name either one)','https://www.senate.gov/senators/senators-contact.htm','Find your senators'],
   29:['Your U.S. representative','https://www.house.gov/representatives/find-your-representative','Find your representative'],
   61:['Your governor','https://www.usa.gov/state-governor','Find your governor'],
   62:['Your state or territory’s capital','https://www.usa.gov/state-governments','Find your state government'],
@@ -62,7 +294,30 @@ const pages=[];
 for(let p=2;p<=19;p++){const group=bank.filter(q=>q.page===p);pages.push({page:p,first:group[0].id,last:group.at(-1).id});}
 function lastID(){return profile.mode==='page'?pages[profile.page-2].last:profile.end;}
 function rangeText(n){return n===1?'Question 1':'Questions 1–'+n;}
-function fullAnswer(q){return profile.personal[q.id] || (q.choices[0]==='@local'?'':q.choices[0]);}
+const defaults={
+  23:'',29:'',30:'',38:'Donald Trump',39:'JD Vance',57:'John Roberts',61:'',62:''
+};
+const offline=window.location?.protocol==='file:';
+const guideUrl=offline?'2025-Civics-Test-128-Questions-and-Answers.pdf':$('guide').href;
+if(offline)$('guide').href=guideUrl;
+function importLocalAnswers(values){
+  if(!Array.isArray(values)||values.length!==4||!values.every(s=>typeof s==='string'&&s.length<=140&&s.trim()))return false;
+  localIDs.forEach((id,i)=>defaults[id]=values[i].trim());
+  return true;
+}
+// The URL fragment stays in the browser. Preview the four values before saving.
+function readPreset(){
+  const hash=window.location?.hash||'';
+  if(!hash.startsWith('#answers='))return null;
+  window.history.replaceState(null,'',window.location.pathname+window.location.search);
+  try{
+    const values=decodeURIComponent(hash.slice(9)).split('|');
+    if(values.length===4&&values.every(s=>s.trim()&&s.length<=140))return values;
+  }catch{}
+  return null;
+}
+let preset=readPreset();
+function fullAnswer(q){return profile.personal[q.id] || defaults[q.id] || '';}
 const storeID=id=>'learner.'+id;
 function people(){
   const keys = disk ? Array.from({length:localStorage.length},(_,i)=>localStorage.key(i)).filter(k=>k&&k.startsWith(prefix+'learner.')).map(k=>k.slice(prefix.length)) : [...memory.keys()].filter(k=>k.startsWith('learner.'));
@@ -72,12 +327,34 @@ let profile=null,screen='profiles';
 function save(){if(profile)write(storeID(profile.id),profile);}
 function press(id,handler){$(id).addEventListener('click',handler);}
 function focusAt(id='main'){const el=$(id); if(el)el.focus({preventScroll:true});}
-function setScreen(next){screen=next;switcher.hidden=next==='profiles';switcher.textContent=profile?'Switch learner · '+profile.name:'Switch learner';window.scrollTo(0,0);}
-function openPerson(id){const p=read(storeID(id));if(!p)return showPeople();profile=p;write('last',id);showDesk();}
+function setScreen(next){
+  stopReading();cancelSpeech();screen=next;
+  switcher.hidden=next==='profiles';
+  switcher.textContent=profile?'Switch · '+profile.name:'Switch learner';
+  switcher.setAttribute('aria-label',profile?'Switch learner, currently '+profile.name:'Switch learner');
+  window.scrollTo(0,0);
+}
+function openPerson(id){
+  const p=read(storeID(id));
+  if(!p)return showPeople();
+  profile=p;
+  if(!p.updatedSpeakerKey){
+    // Old versions sometimes stored the suggested names as personal overrides.
+    if(normalize(p.personal[30]||'')==='mike johnson')delete p.personal[30];
+    p.updatedSpeakerKey=true;
+    save();
+  }
+  write('last',id);showDesk();
+  if(preset){
+    settings();
+    localIDs.forEach((id,i)=>$('ans'+id).value=preset[i]);
+    preset=null;
+  }
+}
 function showPeople(){
   profile=null;setScreen('profiles');write('last',null);
   const list=people();
-  main.innerHTML=`<div class="welcome"><div class="intro"><p class="eyebrow">2025 study edition</p><h1>U.S. civics practice</h1><p class="sub">Learn a page at a time. Quiz yourself only on the questions you’ve studied.</p></div><section class="card"><h2>${list.length?'Choose a learner':'Create your learner profile'}</h2>
+  main.innerHTML=`<div class="welcome"><div class="intro"><p class="eyebrow">2025 study edition</p><h1>U.S. civics practice</h1><p class="sub">Practice the 128 questions from your USCIS guide. Say your answers aloud and check them against the guide.</p></div><section class="card"><h2>${list.length?'Choose a learner':'Create your learner profile'}</h2>
   ${list.length?'<div class="people">'+list.map(p=>'<button class="person" data-person="'+safe(p.id)+'"><span><strong>'+safe(p.name)+'</strong><br><small>'+rangeText(p.mode==='page'?pages[p.page-2].last:p.end)+'</small></span><span aria-hidden="true">→</span></button>').join('')+'</div><hr class="rule">':''}
   <form id="newPerson"><label for="personName">${list.length?'Add another learner':'Learner name'}</label><input id="personName" required maxlength="48" autocomplete="off" placeholder="Your name or nickname"><p class="err" id="nameErr" role="alert"></p><button class="btn" type="submit">Create profile</button></form><p class="fine">Study ranges and progress are saved separately for each learner in this browser.</p></section></div>`;
   main.querySelectorAll('[data-person]').forEach(b=>b.onclick=()=>openPerson(b.dataset.person));
@@ -92,12 +369,36 @@ function showDesk(){
   main.innerHTML=`<div class="introline"><div><p class="eyebrow nameclip">${safe(profile.name)}’s notebook</p><h1>Your practice</h1></div></div>
   <div class="layout"><section class="card setup"><h2>What have you studied?</h2><div class="tabs" role="group" aria-label="Set your study limit by"><button id="byNumber" class="tab" aria-pressed="${profile.mode==='question'}">By question</button><button id="byPage" class="tab" aria-pressed="${profile.mode==='page'}">By PDF page</button></div>
   <form id="rangeForm">${profile.mode==='question'?`<div class="range-row"><div><label for="rangeLimit">Last question studied</label><input id="rangeLimit" type="number" value="${profile.end}" step="1" min="1" max="128" required></div><span class="muted">of 128 questions</span></div>`:`<label for="pageLimit">Last full PDF page studied</label><select id="pageLimit">${pages.map(p=>'<option value="'+p.page+'" '+(p.page===profile.page?'selected':'')+'>Page '+p.page+' · Questions '+p.first+'–'+p.last+'</option>').join('')}</select><p class="fine">Page 1 is the introduction. Practice includes all question pages up to your selection.</p>`}
-  <div id="scope" class="scope" aria-live="polite"></div><button id="begin" class="btn">Start practice</button></form></section>
-  <aside class="card side"><h2>Your answer key</h2><p>Four questions depend on where you live. Add your local answers for multiple-choice practice, or fill them in when they come up.</p><button id="editAnswers" class="alt">Edit personal answers</button><hr class="rule"><p class="fine">Some officeholders change. You can check and update the names in your answer key.</p></aside></div>`;
+  <div id="scope" class="scope" aria-live="polite"></div>
+  <label class="readOption"><input type="checkbox" id="autoRead" ${profile.autoRead!==false?'checked':''}>Read questions aloud in U.S. English</label>
+  <div id="voicePanel" class="voicePanel" hidden>
+    <label for="voiceChoice">American English voice</label>
+    <select id="voiceChoice" aria-describedby="voiceHelp"></select>
+    <div class="voiceRow">
+      <label for="voiceRate">Pace<select id="voiceRate"><option value="0.8">Slower</option><option value="0.93">Relaxed</option><option value="1">Normal</option><option value="1.1">Faster</option></select></label>
+      <button type="button" class="sample" id="previewVoice">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+        <span id="previewLabel">Preview voice</span>
+      </button>
+    </div>
+    <p class="fine" id="voiceHelp"></p><p class="err" id="previewNotice" role="status"></p>
+  </div>
+  <button id="begin" class="btn">Start practice</button></form></section>
+  <aside class="card side"><p class="eyebrow">Personal answers</p><h2>Your interview</h2>
+    <p>Save the four answers for where you live. Check officeholders again close to your interview.</p>
+    <button id="editAnswers" class="alt">Edit personal answers</button>
+    ${!fullAnswer(bank[29])?'<hr class="rule"><p class="fine">Question 30 asks for the House Speaker. '+lookup(bank[29])+' and save the name to enable scoring.</p>':''}
+  </aside></div>`;
+  $('autoRead').disabled=!canRead();
+  if(!canRead())$('autoRead').parentElement.textContent='Read-aloud is unavailable in this browser.';
+  else {
+    $('autoRead').onchange=e=>{profile.autoRead=e.target.checked;stopReading();save();};
+    setupVoices();
+  }
   function scope(){
     const n=lastID(),same=profile.run&&profile.run.limit===n;
     const ongoing=same&&profile.run.pos<profile.run.ids.length;
-    $('scope').innerHTML='<strong>'+rangeText(n)+'</strong> · shuffled without repeats'+(ongoing?'<br><small>Saved round · '+profile.run.records.length+' of '+profile.run.ids.length+' answered or deferred</small>':'');
+    $('scope').innerHTML='<strong>'+rangeText(n)+'</strong> · shuffled without repeats'+(ongoing?'<br><small>Saved round · '+profile.run.records.length+' of '+profile.run.ids.length+' answered or saved</small>':'');
     $('begin').textContent=ongoing?'Resume practice':same?'View round results':'Start practice';
   }
   function mode(m){if(profile.mode!==m){profile.mode=m;save();showDesk();}}
@@ -116,76 +417,525 @@ function showDesk(){
 function startRun(ids){
   const n=lastID(),eligible=ids.filter(id=>id>=1&&id<=n);
   if(!eligible.length)return showDesk();
-  profile.run={limit:n,ids:shuffle(eligible),pos:0,records:[],card:null};save();showQuestion();
-}
-function options(q,right){
-  const values=[right], candidates=[...q.choices.slice(1),...(q.id===62?['Seattle','Houston','Portland']:['George Washington','Abraham Lincoln','James Monroe'])];
-  const key=s=>s.normalize('NFKC').toLowerCase().trim().replace(/[.]/g,'');
-  for(const c of candidates){if(values.length===4)break;if(!values.some(v=>key(v)===key(c)))values.push(c);}
-  return shuffle(values);
+  profile.run={limit:n,ids:shuffle(eligible),pos:0,records:[]};save();showQuestion();
 }
 function lookup(q){const src=officials[q.id];return src?'<a href="'+src[1]+'" target="_blank" rel="noopener">'+safe(src[2])+' ↗</a>':'';}
-function keyDetails(q){
-  const sourceList=q.answers.map(a=>'<li>'+safe(a)+'</li>').join('');
-  return '<details class="details"><summary>See study-guide answers</summary><ul>'+sourceList+'</ul>'+(officials[q.id]?'<p>'+lookup(q)+'</p>':'')+'</details>';
+// Keep the printed guide intact. Spoken alternatives point back to the same bullet.
+const counts={10:2,16:3,19:2,48:2,65:3,67:2,69:2,81:5,126:3};
+const parts={
+  16:[['legislative','legislative branch','Congress'],['executive','executive branch','president'],['judicial','judicial branch','courts']],
+  19:[['Senate','US Senate'],['House','House of Representatives','US House of Representatives']]
+};
+const variants={
+  2:{0:['Constitution of the United States']},
+  6:{0:['basic rights of Americans'],1:['basic rights of people living in the United States']},
+  18:{1:['US legislature','national legislature']},
+  28:{1:['Connecticut Compromise']},
+  48:{14:['Secretary of Defense']},
+  51:{2:['resolves disagreements about the law']},
+  59:{1:['police'],2:['fire departments']},
+  63:{2:['women and men can vote']},
+  65:{0:['expression'],1:['speech'],2:['assembly'],3:['right to petition the government'],4:['religion']},
+  67:{4:['help the nation','help the nation if needed','do important work for the nation','do important work for the nation if needed']},
+  71:{2:['16th Amendment']},
+  77:{2:['boarding','quartering'],5:['Tea Act'],9:['Coercive Acts']},
+  79:{0:['July fourth 1776','July 4th 1776','fourth of July 1776','4th of July 1776','7/4/1776']},
+  80:{2:['Battle of Trenton'],5:['British surrender at Yorktown']},
+  82:{0:['Constitution of the United States']},
+  87:{2:['Louisiana Purchase']},
+  93:{6:['Antietam','Sharpsburg','Battle of Antietam','Battle of Sharpsburg']},
+  94:{0:['Emancipation Proclamation'],1:['preserved the union']},
+  99:{0:['Susan Anthony']},
+  104:{0:['1929']},
+  105:{0:['Franklin D Roosevelt','FDR']},
+  107:{1:['President during the Korean War'],3:['Created the Interstate System']},
+  118:{1:['cars','internal combustion engine'],6:['IC']},
+  120:{1:['Liberty Island','New Jersey','near New York City','on the Hudson','on the Hudson River']},
+  126:{1:['Martin Luther King Day','MLK Day'],2:['Washington’s Birthday'],5:['Fourth of July','4th of July'],9:['Thanksgiving'],10:['Christmas']}
+};
+const numberForms={
+  'four hundred and thirty five':'435','four hundred thirty five':'435','one hundred':'100',
+  'twenty seven':'27','seventeen seventy six':'1776','eighteen twelve':'1812','eighteen seventy':'1870',
+  'nineteen twenty nine':'1929','nineteen twenty':'1920','nineteen fifty six':'1956',
+  'twenty second':'22nd','thirty fourth':'34th',fourteenth:'14th',fifteenth:'15th',sixteenth:'16th',nineteenth:'19th',
+  first:'1st',third:'3rd',fourth:'4th',eighteen:'18',thirteen:'13',fifty:'50',
+  one:'1',two:'2',four:'4',five:'5',six:'6',nine:'9'
+};
+const numbers=new RegExp('\\b('+Object.keys(numberForms).join('|')+')\\b','g');
+function normalize(text){
+  return text.normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'')
+    .replace(/[.’']/g,'').replace(/&/g,' and ').replace(/[^\p{L}\d]+/gu,' ').trim()
+    .replace(/\b(?:d c|j d|u s s r|i c|m l k|f d r)\b/g,m=>m.replaceAll(' ',''))
+    .replace(/\b(?:u s(?: a)?|usa|united states(?: of america)?)\b/g,'us')
+    .replace(/\bworld war (ii|i)\b/g,(_,n)=>'world war '+n.length)
+    .replace(numbers,m=>numberForms[m])
+    .replace(/\b(?:the|a|an|um|uh)\b/g,' ').replace(/\s+/g,' ').trim();
 }
-function showQuestion(){
-  const r=profile.run;if(!r||r.limit!==lastID())return showDesk();
+function spokenForms(q,personal){
+  const groups=parts[q.id] || (officials[q.id] ? personal.split(';').map(s=>[s]) : q.answers.map((answer,i)=>{
+    // Parentheses can enclose optional words, alternate wording or a repeated number.
+    let forms=[answer];
+    const base=answer.split(' [')[0];
+    let optional=[base];
+    for(const [phrase] of base.matchAll(/\([^)]+\)/g)){
+      optional=optional.flatMap(s=>[s,s.replace(phrase,' ')]);
+    }
+    forms.push(...optional,...(variants[q.id]?.[i] || []));
+    if([22,25,36].includes(q.id))forms.push(base.split(' ')[0]);
+    return forms;
+  }));
+  const forms=[];
+  groups.forEach((group,index)=>{
+    const keys=new Set(group.map(normalize));
+    for(const key of keys){
+      if(!key)continue;
+      forms.push({key,index});
+      if(officials[q.id] && q.id!==62){
+        const title={23:'senator',29:'representative',30:'speaker',38:'president',39:'vice president',57:'chief justice',61:'governor'}[q.id];
+        const names=[key];
+        if(localIDs.includes(q.id) || defaults[q.id].split(';').some(s=>key===normalize(s))){
+          names.push(key.split(' ').at(-1));
+          if(localIDs.includes(q.id))names.push('dr '+key);
+          if(q.id===38)names.push('donald j trump','donald john trump');
+          if(q.id===57)names.push('john g roberts','john g roberts jr','john roberts jr');
+        }
+        for(const name of names)forms.push({key:name,index},{key:title+' '+name,index});
+      }
+    }
+  });
+  return forms.sort((a,b)=>b.key.length-a.key.length);
+}
+function grade(q,raw,personal=''){
+  const needed=counts[q.id]||1;
+  const forms=spokenForms(q,personal);
+  let rest=normalize(raw).replace(/^(?:i think |i believe )?(?:my answer is |answer is |it is |its |they are |there are |that is |that would be |he is |she is |his name is |her name is )?/,'');
+  const found=new Set();
+  // Consume the entire response. A phrase inside a denial or a wrong guess never suffices.
+  while(rest){
+    const form=forms.find(f=>rest===f.key || rest.startsWith(f.key+' '));
+    if(!form)break;
+    found.add(form.index);
+    rest=rest.slice(form.key.length).trimStart().replace(/^(?:and |also |as well as )/,'');
+  }
+  return {correct:!rest && found.size>=needed,needed,matched:[...found],unmatched:!!rest};
+}
+
+// Call speak synchronously from Start, Next or Replay to keep the mobile user gesture.
+let reading=null;
+function canRead(){
+  return !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+}
+// The browser exposes voice names and locale, but no standard quality rating.
+function voiceRank(voice){
+  const name=voice.name||'';
+  if(/novelty|whisper|bells|bad news|good news|trinoids|zarvox|wobble|organ|hysterical|junior|jester|cellos|boing|bahh|bubbles|deranged|superstar|albert|ralph|fred\b/i.test(name))return -1;
+  if(/natural|neural|premium|wavenet|studio|journey|chirp|high quality/i.test(name))return 6;
+  if(/enhanced|siri|\bhd\b/i.test(name))return 5;
+  if(/google us english|google.*united states/i.test(name))return 4;
+  if(/compact|espeak|robot/i.test(name))return 0;
+  if(/samantha|ava|nathan|allison|evan|joelle|aaron/i.test(name))return 3;
+  return voice.default?2:1;
+}
+function usVoices(){
+  if(!canRead())return [];
+  return window.speechSynthesis.getVoices()
+    .filter(v=>/^en[-_]US\b/i.test(v.lang))
+    .sort((a,b)=>voiceRank(b)-voiceRank(a) || Number(!!b.localService)-Number(!!a.localService));
+}
+function voiceId(v){return v.voiceURI || v.name;}
+function bestVoice(voices){
+  const choice=profile?.voiceId;
+  return (choice && voices.find(v=>voiceId(v)===choice)) || voices.find(v=>voiceRank(v)>=0);
+}
+function refreshVoices(){
+  if(screen!=='desk'||!profile||!canRead())return;
+  const list=$('voiceChoice'),voices=usVoices();
+  const first=voices.find(v=>voiceRank(v)>=0);
+  list.innerHTML='<option value="">Automatic'+(first?' · '+safe(first.name):' · U.S. English')+'</option>'+
+    voices.map(v=>'<option value="'+safe(voiceId(v))+'">'+safe(v.name)+(v.localService===false?' (online)':'')+'</option>').join('');
+  const saved=voices.find(v=>voiceId(v)===profile.voiceId);
+  list.value=saved?profile.voiceId:'';
+  const voice=bestVoice(voices);
+  let note='';
+  if(profile.voiceId&&!saved)note='Your saved voice is unavailable. Using automatic selection. ';
+  if(!voices.length)note+='Your browser will choose the U.S. English voice.';
+  else if(voices.length===1)note+='Your browser offers one U.S. voice. More may appear if you install an enhanced U.S. English voice on your phone.';
+  else note+='Preview the same question with different voices. Your choice saves automatically.';
+  if(voice?.localService===false)note+=' This voice uses an online speech service.';
+  $('voiceHelp').textContent=note;
+}
+function setupVoices(){
+  $('voicePanel').hidden=false;
+  const rates=$('voiceRate');
+  rates.value=String(profile.voiceRate||0.93);
+  refreshVoices();
+  function change(){
+    stopReading();
+    $('previewNotice').textContent='';
+    save();
+    refreshVoices();
+  }
+  $('voiceChoice').onchange=e=>{profile.voiceId=e.target.value;change();};
+  rates.onchange=()=>{profile.voiceRate=Number(rates.value);change();};
+  press('previewVoice',()=>{
+    if(reading)return stopReading();
+    speakText(bank[0].q,$('previewLabel'),$('previewNotice'),'Preview voice','Stop preview');
+  });
+}
+if(canRead()){
+  window.speechSynthesis.addEventListener?.('voiceschanged',refreshVoices);
+  window.speechSynthesis.getVoices();
+}
+function stopReading(){
+  if(!reading)return;
+  const active=reading;
+  reading=null;
+  active.label.textContent=active.idle;
+  window.speechSynthesis.cancel();
+}
+function speakText(text,label,notice,idle,playing){
+  if(!canRead() || listening)return;
+  stopReading();
+  const synth=window.speechSynthesis;
+  notice.textContent='';
+  const voices=usVoices();
+  const preferred=bestVoice(voices);
+  const backup=voices.find(v=>v!==preferred && v.localService && voiceRank(v)>=0);
+  function play(voice,canRetry){
+    const utterance=new window.SpeechSynthesisUtterance(text);
+    utterance.lang='en-US';
+    utterance.rate=profile.voiceRate||0.93;
+    if(voice)utterance.voice=voice;
+    const active={utterance,label,idle};
+    reading=active;
+    label.textContent=playing;
+    function finish(error){
+      if(reading!==active)return;
+      reading=null;
+      label.textContent=idle;
+      if(!error)return;
+      if(canRetry && backup && !['not-allowed','canceled','interrupted'].includes(error)){
+        notice.textContent='The selected voice is unavailable. Using '+backup.name+' for this reading.';
+        play(backup,false);
+        return;
+      }
+      notice.textContent='Couldn’t play audio. Tap to play again or choose another U.S. voice in Study range.';
+    }
+    utterance.onend=()=>finish();
+    utterance.onerror=e=>finish(e?.error||'unavailable');
+    try{synth.speak(utterance);}catch{finish('unavailable');}
+  }
+  play(preferred,true);
+}
+function readQuestion(q){
+  speakText(q.q,$('readLabel'),$('readNotice'),'Replay question','Stop reading');
+}
+function bindReader(q,autoplay){
+  if(!canRead()){
+    $('readQuestion').hidden=true;
+    $('readNotice').textContent='Read-aloud is unavailable in this browser.';
+    return;
+  }
+  press('readQuestion',()=>reading?stopReading():readQuestion(q));
+  if(autoplay && profile.autoRead!==false)readQuestion(q);
+}
+
+// Only the recognizer for the visible question can change its transcript.
+let listening=null;
+function cancelSpeech(){
+  if(!listening)return;
+  const current=listening;
+  listening=null;
+  clearTimeout(current.timer);
+  try{current.rec.abort();}catch{}
+}
+function bindAnswer(submit){
+  const Speech=window.SpeechRecognition || window.webkitSpeechRecognition;
+  const box=$('answer'), mic=$('speak'), status=$('voiceStatus'), check=$('check');
+  function update(){
+    check.disabled=!box.value.trim() || !!listening;
+    $('clear').hidden=!box.value || !!listening;
+    $('reveal').disabled=!!listening;
+    $('readQuestion').disabled=!!listening;
+  }
+  function message(s,error=false){
+    status.textContent=s;
+    status.classList.toggle('alert',error);
+  }
+  function ready(msg,error=false){
+    box.readOnly=false;
+    mic.disabled=false;
+    mic.setAttribute('aria-pressed','false');
+    $('micText').textContent=box.value.trim()?'Hold to add more':'Hold to speak';
+    message(msg,error);
+    update();
+  }
+  const hint=Speech?'Release to finish. You can edit the text before checking.':'Type or use the microphone on your phone’s keyboard. Voice input is unavailable here.';
+  mic.hidden=!Speech;
+  $('privacy').hidden=!Speech;
+  box.oninput=()=>ready(hint);
+  press('clear',()=>{box.value='';ready(hint);});
+  press('check',()=>{if(!listening && box.value.trim())submit(box.value.trim());});
+  press('reveal',()=>submit(''));
+  ready(hint);
+  if(!Speech)return;
+
+  function release(token){
+    const session=listening;
+    if(!session || session.token!==token || session.released)return;
+    session.released=true;
+    mic.setAttribute('aria-pressed','false');
+    clearTimeout(session.timer);
+    if(!session.started){
+      cancelSpeech();
+      ready('Hold again until you see “Listening”, then speak.');
+      return;
+    }
+    $('micText').textContent='Finishing…';
+    message('Waiting for your last words…');
+    session.timer=setTimeout(()=>{if(listening===session){cancelSpeech();ready(hint);}},4500);
+    try{session.rec.stop();}catch{cancelSpeech();ready(hint);}
+  }
+  function hold(token){
+    if(listening)return;
+    stopReading();
+    box.blur();
+    const before=box.value.trim();
+    const fallback='Voice input could not start. Try again or use keyboard dictation.';
+    try{
+      const rec=new Speech();
+      rec.lang='en-US';
+      rec.interimResults=true;
+      rec.continuous=true;
+      const session={rec,token,release};
+      listening=session;
+      box.readOnly=true;
+      mic.setAttribute('aria-pressed','true');
+      $('micText').textContent='Starting…';
+      message('Keep holding. Allow microphone access if prompted.');
+      update();
+      session.timer=setTimeout(()=>{if(listening===session)release(token);},60000);
+      rec.onstart=()=>{
+        if(listening!==session){try{rec.abort();}catch{}return;}
+        session.started=true;
+        $('micText').textContent='Listening…';
+        message('Speak now. Release when you finish.');
+      };
+      rec.onresult=e=>{
+        if(listening!==session)return;
+        const words=Array.from(e.results,r=>r[0].transcript.trim()).join(' ');
+        box.value=[before,words].filter(Boolean).join(' ');
+        box.scrollTop=box.scrollHeight;
+      };
+      rec.onerror=e=>{
+        if(listening!==session)return;
+        const errors={
+          'not-allowed':'Microphone access is blocked. Allow it in your browser or type below.',
+          'service-not-allowed':'This browser blocked speech recognition. Try keyboard dictation or type your answer.',
+          'audio-capture':'No microphone available. Check your microphone or type your answer.',
+          'network':'The speech service could not connect. Try again or type your answer.',
+          'no-speech':'No speech detected. Try speaking again or type your answer.'
+        };
+        cancelSpeech();
+        ready(errors[e.error]||fallback,true);
+      };
+      rec.onend=()=>{
+        if(listening!==session)return;
+        clearTimeout(session.timer);
+        listening=null;
+        ready(box.value.trim()===before?'No new speech detected. Try again or type your answer.':hint);
+      };
+      rec.start();
+    }catch{cancelSpeech();ready(fallback,true);}
+  }
+  mic.oncontextmenu=e=>e.preventDefault();
+  mic.onpointerdown=e=>{
+    if(e.button!==0 || !e.isPrimary || listening)return;
+    e.preventDefault();
+    try{mic.setPointerCapture(e.pointerId);}catch{}
+    hold(e.pointerId);
+  };
+  mic.onpointerup=mic.onpointercancel=mic.onlostpointercapture=e=>release(e.pointerId);
+  mic.onkeydown=e=>{
+    if(e.key!==' ' && e.key!=='Enter')return;
+    e.preventDefault();
+    if(!e.repeat)hold(e.key);
+  };
+  mic.onkeyup=e=>release(e.key);
+  mic.onblur=()=>{if(typeof listening?.token==='string')release(listening.token);};
+}
+// Pointer capture may fail when the browser shows its first permission prompt.
+for(const type of ['pointerup','pointercancel']){
+  window.addEventListener(type,e=>listening?.release(e.pointerId));
+}
+function quiet(){
+  stopReading();
+  if(listening)listening.release(listening.token);
+}
+window.addEventListener('blur',quiet);
+window.addEventListener('pagehide',quiet);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet();});
+
+/* Quiz */
+function keyDetails(q,record,open=false){
+  const matched=record.matched||[];
+  const personal=officials[q.id];
+  const items=q.answers.map((a,i)=>{
+    const hit=!personal && !parts[q.id] && matched.includes(i);
+    return '<li class="'+(hit?'matched':'')+'">'+safe(a)+'</li>';
+  }).join('');
+  const key=personal?'<div class="localkey"><p class="smallcap">Practice answer</p><strong>'+
+    safe(fullAnswer(q).split(';').map(s=>s.trim()).join(' or ')||'Verification needed')+'</strong> · '+lookup(q)+'</div>':'';
+  return key+'<details class="details" '+(open?'open':'')+'><summary>USCIS guide · '+
+    (personal?'official note':q.answers.length===1?'answer':q.answers.length+' answers')+
+    '</summary><ul>'+items+'</ul>'+(q.note?'<p>'+safe(q.note)+'</p>':'')+'</details>';
+}
+function answerForm(q){
+  if(officials[q.id]&&!fullAnswer(q))return `<div class="answerbox">
+    <p>Verify the answer for your interview before practicing this question.</p>
+    <p class="speakerLink">${lookup(q)}</p>
+    <form id="speakerForm"><label for="speakerName">${safe(officials[q.id][0])}</label>
+      <input id="speakerName" maxlength="140" required autocomplete="off">
+      <div class="quizfoot"><button id="deferSpeaker" type="button" class="alt">Skip without scoring</button>
+        <button class="btn">Save and practice</button></div>
+    </form></div>`;
+  const n=counts[q.id]||1;
+  return `<div class="answerbox">
+    <div class="barline"><label for="answer">${n===1?'Give one answer':'Give '+n+' different answers in any order'}</label>
+      <button class="btn" id="speak" aria-pressed="false">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>
+        <span id="micText">Hold to speak</span>
+      </button>
+    </div>
+    <textarea rows="3" id="answer" placeholder="Your answer…" aria-describedby="voiceStatus" autocomplete="off" maxlength="1500"></textarea>
+    <div class="barline"><p id="voiceStatus" role="status"></p><button id="clear" class="light" hidden>Clear</button></div>
+    <div class="quizfoot"><button class="linkbtn" id="reveal">Show answers &amp; review later</button>
+      <button class="btn" id="check" disabled>Check answer</button></div>
+    <p class="fine" id="privacy">Your browser may send audio to its speech service. This notebook saves your checked text in this browser only.</p>
+  </div>`;
+}
+function feedback(q,record,last){
+  const hit=record.status==='correct', revealed=record.status==='deferred';
+  const n=counts[q.id]||1, found=record.matched?.length||0;
+  let title=hit?'Correct':revealed?'Saved for review':'No match';
+  let info='';
+  if(!revealed && n>1 && record.matched){
+    title=hit?'Correct · '+found+' different answers matched':'Review your list';
+    if(!hit && !record.unmatched){
+      title=found+' of '+n+' answers matched';
+      info='Give '+(n-found)+' more. Each answer counts once.';
+    }
+    if(!hit && record.unmatched)info='Some words didn’t match the guide. Check your transcript and try again.';
+  }
+  if(!hit && !revealed && !info)info='Check the wording below. You can edit your response if the microphone misheard you.';
+  return `${record.pick?'<p class="smallcap">Your answer</p><p class="transcript">'+safe(record.pick)+'</p>':''}
+    <div class="feedback ${hit||revealed?'good':'bad'}" id="feedback" role="status" tabindex="-1"><strong>${title}</strong>${info}</div>
+    <div class="quizfoot">
+      ${!hit&&!revealed?'<button class="alt" id="edit">Edit &amp; retry</button>':'<span></span>'}
+      <button class="btn" id="next">${last?'See results':'Next question'} →</button>
+    </div>
+    ${keyDetails(q,record,true)}`;
+}
+function showQuestion(draft=''){
+  const r=profile.run;
+  if(!r||r.limit!==lastID())return showDesk();
   if(r.pos>=r.ids.length)return showResults();
   setScreen('quiz');
-  const q=bank[r.ids[r.pos]-1],old=r.records[r.pos],right=old?old.right:fullAnswer(q);
-  if(!old && right && (!r.card||r.card.id!==q.id||r.card.right!==right)){r.card={id:q.id,right,opts:options(q,right)};save();}
-  const order=old?old.opts:(r.card?r.card.opts:[]), count=r.ids.length, multiple={10:2,48:2,65:3,67:2,69:2,81:5,126:3}[q.id];
-  let content='';
-  if(!right&&!old){
-    content=`<div class="personalform"><p>This answer depends on where you live. Look it up and save it for this learner.</p><p>${lookup(q)}</p><details class="details"><summary>See the guide’s location notes</summary><ul>${q.answers.map(a=>'<li>'+safe(a)+'</li>').join('')}</ul></details>
-    <form id="inlineForm" class="formfield"><label for="localName">${safe(officials[q.id][0])}</label><input id="localName" maxlength="140" required autocomplete="off"><button class="btn">Save answer and practice</button></form><button class="linkbtn" id="defer">Leave for later</button></div>`;
-  }else{
-    content=`<p class="meta">${multiple?'Choose the group with '+multiple+' correct answers.':'Choose one answer.'}</p><div class="choices" role="group" aria-label="Answer choices">${order.map((v,i)=>{
-      let cls='choice',mark='';if(old&&v===old.right){cls+=' good';mark=' · Correct answer';}else if(old&&v===old.pick){cls+=' bad';mark=' · Your answer';}
-      return '<button class="'+cls+'" data-idx="'+i+'" aria-disabled="'+!!old+'"><span class="letter" aria-hidden="true">'+String.fromCharCode(65+i)+'</span><span>'+safe(v)+(mark?'<strong>'+mark+'</strong>':'')+'</span></button>';
-    }).join('')}</div>`;
-    if(old){
-      const hit=old.status==='correct';
-      content+=`<div class="feedback ${hit?'good':'bad'}" id="feedback" tabindex="-1" role="status"><strong>${hit?'Correct.':'Review this answer.'}</strong>${safe(old.right)}</div>${keyDetails(q)}<div class="quizfoot"><a class="meta" href="2025-Civics-Test-128-Questions-and-Answers.pdf#page=${q.page}" target="_blank" rel="noopener">PDF page ${q.page} ↗</a><button class="btn" id="next">${r.pos+1===count?'See results':'Next question'} →</button></div>`;
-    }
-  }
-  main.innerHTML=`<section class="quizwrap"><div class="quizhead"><span class="meta"><strong>${r.pos+1} of ${count} in this round</strong> · ${rangeText(r.limit)}</span><button class="light" id="pause">Study range</button></div><div class="meter" aria-hidden="true"><span style="width:${100*r.records.length/count}%"></span></div><article class="card"><p class="eyebrow">Question ${q.id} · PDF page ${q.page}</p><h1 class="qtitle" id="qHeading" tabindex="-1">${safe(q.q)}</h1><p class="qmeta">${safe(q.section)}</p>${content}</article></section>`;
+  const q=bank[r.ids[r.pos]-1],old=r.records[r.pos],count=r.ids.length;
+  main.innerHTML=`<section class="quizwrap">
+    <div class="quizhead"><span class="meta"><strong>${r.pos+1} of ${count} in this round</strong> · ${rangeText(r.limit)}</span><button class="light" id="pause">Study range</button></div>
+    <div class="meter" aria-hidden="true"><span style="width:${100*r.records.length/count}%"></span></div>
+    <article class="card">
+      <div class="barline questionTools"><p class="eyebrow">Question ${q.id}${q.star?' <span title="65/20 special consideration">*</span>':''}</p>
+        <button class="light" id="readQuestion">
+          <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+          <span id="readLabel">Read question</span>
+        </button></div>
+      <p id="readNotice" class="err" role="status"></p>
+      <h1 class="qtitle" id="qHeading" tabindex="-1">${safe(q.q)}</h1>
+      <p class="qmeta">${safe(q.section)} · <a href="${guideUrl}#page=${q.page}" target="_blank" rel="noopener">PDF page ${q.page} ↗</a></p>
+      ${old?feedback(q,old,r.pos+1===count):answerForm(q)}
+    </article></section>`;
   press('pause',showDesk);
-  if(!right&&!old){
-    $('inlineForm').onsubmit=e=>{e.preventDefault();const v=$('localName').value.trim();if(!v){$('localName').focus();return;}profile.personal[q.id]=v;r.card=null;save();showQuestion();};
-    press('defer',()=>{r.records.push({id:q.id,status:'deferred',right:'',opts:[]});r.pos++;r.card=null;save();showQuestion();});
-  }else if(!old){
-    main.querySelectorAll('[data-idx]').forEach(b=>b.onclick=()=>{
-      const selected=order[Number(b.dataset.idx)];if(r.records[r.pos])return;
-      r.records.push({id:q.id,status:selected===right?'correct':'missed',pick:selected,right,opts:order});save();showQuestion();focusAt('feedback');
+  bindReader(q,!old && !draft);
+  if(old){
+    press('next',()=>{r.pos++;save();showQuestion();});
+    if($('edit'))press('edit',()=>{r.records.pop();save();showQuestion(old.pick);});
+    focusAt('feedback');
+    $('feedback').scrollIntoView({block:'nearest'});
+    return;
+  }
+  if(officials[q.id]&&!fullAnswer(q)){
+    $('speakerForm').onsubmit=e=>{
+      e.preventDefault();
+      const value=$('speakerName').value.trim();
+      if(!normalize(value))return $('speakerName').focus();
+      profile.personal[q.id]=value;
+      save();showQuestion();
+    };
+    press('deferSpeaker',()=>{
+      r.records.push({id:q.id,pick:'',status:'deferred'});
+      r.pos++;save();showQuestion();
     });
-  }else {press('next',()=>{r.pos++;r.card=null;save();showQuestion();});}
-  if(!old)focusAt('qHeading');
+    focusAt('qHeading');
+    return;
+  }
+  $('answer').value=draft;
+  bindAnswer(pick=>{
+    if(r.records[r.pos])return;
+    const right=officials[q.id]?fullAnswer(q):'';
+    const {correct,matched,unmatched}=grade(q,pick,right);
+    r.records.push({id:q.id,pick,right,matched,unmatched,status:!pick?'deferred':correct?'correct':'missed'});
+    save();showQuestion();
+  });
+  focusAt(draft?'answer':'qHeading');
+}
+function reviewItem(record){
+  const q=bank[record.id-1];
+  return '<div class="review"><p><strong>Q'+q.id+'</strong> · '+safe(q.q)+'</p><p class="muted">'+
+    (record.status==='deferred'?'Saved for review.':'Your answer was “'+safe(record.pick)+'”')+
+    '</p>'+keyDetails(q,record)+'</div>';
 }
 function showResults(){
   setScreen('results');
   const r=profile.run, correct=r.records.filter(x=>x.status==='correct').length,miss=r.records.filter(x=>x.status==='missed'),later=r.records.filter(x=>x.status==='deferred'),tried=correct+miss.length,revisit=r.records.filter(x=>x.status!=='correct');
-  main.innerHTML=`<div class="quizwrap"><section class="card"><p class="eyebrow nameclip">${safe(profile.name)} · ${rangeText(r.limit)}</p><h1 class="qtitle">Round complete</h1><p class="resultNumber">${correct} / ${tried}</p><p>${tried?'Correct among the questions you answered.':'No questions scored this round.'}${later.length?' '+later.length+' left for later.':''}</p>
-  <div class="actions">${revisit.length?'<button class="btn" id="retry">Practice missed or deferred ('+revisit.length+')</button>':''}<button id="again" class="${revisit.length?'alt':'btn'}">Shuffle full range</button><button id="back" class="alt">Study range</button></div>${revisit.length?'<hr class="rule"><h2>To review</h2>'+revisit.map(x=>'<div class="review"><p><strong>Q'+x.id+'</strong> · '+safe(bank[x.id-1].q)+'</p><p class="muted">'+(x.status==='deferred'?'Local answer needed.':'Your answer: '+safe(x.pick)+'<br>Correct answer: '+safe(x.right))+'</p></div>').join(''):''}</section></div>`;
+  main.innerHTML=`<div class="quizwrap"><section class="card"><p class="eyebrow nameclip">${safe(profile.name)} · ${rangeText(r.limit)}</p><h1 class="qtitle">Round complete</h1><p class="resultNumber">${correct} / ${tried}</p><p>${tried?'Correct among the questions you answered.':'No questions scored this round.'}${later.length?' '+later.length+' saved for review.':''}</p>
+  <div class="actions">${revisit.length?'<button class="btn" id="retry">Practice missed or saved ('+revisit.length+')</button>':''}<button id="again" class="${revisit.length?'alt':'btn'}">Shuffle full range</button><button id="back" class="alt">Study range</button></div>${revisit.length?'<hr class="rule"><h2>To review</h2>'+revisit.map(reviewItem).join(''):''}</section></div>`;
   if(revisit.length)press('retry',()=>startRun(revisit.map(x=>x.id)));
   press('again',()=>startRun(bank.filter(q=>q.id<=lastID()).map(q=>q.id)));press('back',showDesk);focusAt();
 }
 function settings(){
   let fields='';
   for(const id of [...localIDs,30,38,39,57]){
-    if(id===30)fields+='<hr class="rule"><h3>National officeholders</h3><p class="fine">Starting names are included. Check the official directory and update a name if it changes.</p>';
+    if(id===30)fields+='<hr class="rule"><h3>National officeholders</h3><p class="fine">Use the House directory to confirm the Speaker. Leave this field empty to skip grading question 30 until you verify the name.</p>';
     const q=bank[id-1],v=fullAnswer(q);
     fields+='<div class="formfield"><label for="ans'+id+'">Q'+id+' · '+safe(officials[id][0])+'</label><input id="ans'+id+'" maxlength="140" autocomplete="off" value="'+safe(v)+'">'+lookup(q)+'</div>';
   }
   $('answerForm').innerHTML=fields+'<div class="saveRow"><button class="btn">Save answers</button></div>';
-  $('answerForm').onsubmit=e=>{e.preventDefault();for(const id of [...localIDs,30,38,39,57]){const v=$('ans'+id).value.trim();if(v)profile.personal[id]=v;else delete profile.personal[id];}save();dialog.close();showDesk();};
+  $('answerForm').onsubmit=e=>{
+    e.preventDefault();
+    for(const id of [...localIDs,30,38,39,57]){
+      const v=$('ans'+id).value.split(';').map(s=>s.trim()).filter(s=>normalize(s)).join('; ');
+      if(v && v!==defaults[id])profile.personal[id]=v;
+      else delete profile.personal[id];
+    }
+    save();dialog.close();showDesk();
+  };
   dialog.showModal();
 }
 press('closeSettings',()=>dialog.close());switcher.onclick=showPeople;
 $('home').onclick=e=>{e.preventDefault();profile?showDesk():showPeople();};
-const previous=read('last');
-if(previous&&read(storeID(previous)))openPerson(previous);else showPeople();
+function initialize(){
+  const previous=read('last');
+  if(previous&&read(storeID(previous)))openPerson(previous);else showPeople();
+}
+if(offline){
+  const local=document.createElement('script');
+  local.src='private/preset.js';
+  local.onload=()=>{importLocalAnswers(window.localCivicsAnswers);initialize();};
+  local.onerror=initialize;
+  document.head.append(local);
+}else initialize();
 
 </script>
 </body></html>
